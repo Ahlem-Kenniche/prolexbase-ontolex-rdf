@@ -1,0 +1,17 @@
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+
+SELECT ?entity ?entityName
+WHERE {
+
+  prolex:Pivot_45415 prolex:accessibleVia ?entity .
+
+  ?entity prolex:hasLexicalEntry ?entry .
+
+  ?entry ontolex:canonicalForm ?form .
+
+  ?form ontolex:writtenRep ?entityName .
+
+  FILTER(lang(?entityName) = "en")
+}
+LIMIT 50

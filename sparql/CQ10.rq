@@ -1,0 +1,11 @@
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+SELECT ?type ?typeLabel (COUNT(DISTINCT ?pivot) AS ?numberOfEntities)
+WHERE {
+  ?pivot prolex:hasType ?type .
+  OPTIONAL {
+    ?type prolex:typeLabel ?typeLabel .
+    FILTER(lang(?typeLabel) = "en")
+  }
+}
+GROUP BY ?type ?typeLabel
+ORDER BY DESC(?numberOfEntities)

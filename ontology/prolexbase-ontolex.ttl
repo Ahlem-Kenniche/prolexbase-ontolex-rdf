@@ -1,0 +1,901 @@
+@prefix : <https://prolexbase.univ-oran.dz/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix prolex: <https://prolexbase.univ-oran.dz/ontology#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@base <https://prolexbase.univ-oran.dz/ontology#> .
+
+<https://prolexbase.univ-oran.dz/ontology> rdf:type owl:Ontology ;
+                                            owl:imports <http://www.w3.org/2004/02/skos/core> ,
+                                                        <http://www.w3.org/ns/lemon/ontolex> ;
+                                            dcterms:description "Partial and cautious alignment of the Prolexbase core model with OntoLex-Lemon, enriched with examples covering several proper-name types, including Arabic dialectal variants and selected morphological derivatives encoded as otherForm."@en ;
+                                            dcterms:title "Prolexbase partial alignment with OntoLex-Lemon"@en .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  https://prolexbase.univ-oran.dz/ontology#accessibleVia
+prolex:accessibleVia rdf:type owl:ObjectProperty ;
+                     rdfs:subPropertyOf skos:related ;
+                     rdfs:comment "Weak alignment: accessibleVia is modeled as a specialized associative relation and therefore aligned as a subproperty of skos:related rather than by strict equivalence."@en ;
+                     rdfs:label "accessible via"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#hasAliasCategory
+prolex:hasAliasCategory rdf:type owl:ObjectProperty ;
+                        rdfs:domain prolex:LexicalEntry ;
+                        rdfs:range prolex:AliasCategory ;
+                        rdfs:label "has alias category"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#hasCollocation
+prolex:hasCollocation rdf:type owl:ObjectProperty ;
+                      rdfs:subPropertyOf owl:topObjectProperty ;
+                      rdfs:domain prolex:Pivot ;
+                      rdfs:range prolex:Collocation .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#hasLanguage
+prolex:hasLanguage rdf:type owl:ObjectProperty ;
+                   rdfs:domain prolex:LexicalEntry ;
+                   rdfs:range prolex:Language ;
+                   rdfs:label "has language"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#hasLexicalEntry
+prolex:hasLexicalEntry rdf:type owl:ObjectProperty ;
+                       rdfs:subPropertyOf ontolex:isDenotedBy ;
+                       owl:inverseOf prolex:isLexicalEntryOf ;
+                       rdfs:domain prolex:Pivot ;
+                       rdfs:range prolex:LexicalEntry ;
+                       rdfs:label "has lexical entry"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#hasMeronym
+prolex:hasMeronym rdf:type owl:ObjectProperty ;
+                  owl:inverseOf prolex:isPartOf ;
+                  rdfs:domain prolex:Pivot ;
+                  rdfs:range prolex:Pivot ;
+                  rdfs:label "has meronym"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#hasMorphology
+prolex:hasMorphology rdf:type owl:ObjectProperty ;
+                     rdfs:domain prolex:LexicalEntry ;
+                     rdfs:range prolex:Morphology ;
+                     rdfs:label "has morphology"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#hasMorphologyConstraint
+prolex:hasMorphologyConstraint rdf:type owl:ObjectProperty ;
+                               rdfs:subPropertyOf owl:topObjectProperty ;
+                               rdfs:domain prolex:AccessibilityContext ;
+                               rdfs:range prolex:Morphology .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#hasScript
+prolex:hasScript rdf:type owl:ObjectProperty ;
+                 rdfs:domain prolex:Language ;
+                 rdfs:range prolex:Script ;
+                 rdfs:label "has script"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#hasSynonym
+prolex:hasSynonym rdf:type owl:ObjectProperty ;
+                  rdfs:subPropertyOf skos:closeMatch ;
+                  rdf:type owl:SymmetricProperty ;
+                  rdfs:domain prolex:Pivot ;
+                  rdfs:range prolex:Pivot ;
+                  rdfs:comment "Weak alignment: synonymy in Prolexbase is treated as a near-equivalence relation between pivots and is therefore aligned conservatively with skos:closeMatch."@en ;
+                  rdfs:label "has synonym"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#hasTemporalFrequency
+prolex:hasTemporalFrequency rdf:type owl:ObjectProperty ;
+                            rdfs:domain prolex:LexicalEntry ;
+                            rdfs:range prolex:TemporalFrequency ;
+                            rdfs:label "has temporal frequency"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#hasType
+prolex:hasType rdf:type owl:ObjectProperty ;
+               rdfs:domain prolex:Pivot ;
+               rdfs:range prolex:Type ;
+               rdfs:label "has type"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#isDialectOf
+prolex:isDialectOf rdf:type owl:ObjectProperty ;
+                   rdfs:subPropertyOf owl:topObjectProperty ;
+                   rdfs:domain prolex:Dialect ;
+                   rdfs:range prolex:Language .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#isLexicalEntryOf
+prolex:isLexicalEntryOf rdf:type owl:ObjectProperty ;
+                        rdfs:subPropertyOf ontolex:denotes ;
+                        rdfs:domain prolex:LexicalEntry ;
+                        rdfs:range prolex:Pivot ;
+                        rdfs:label "is lexical entry of"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#isPartOf
+prolex:isPartOf rdf:type owl:ObjectProperty ;
+                rdfs:domain prolex:Pivot ;
+                rdfs:range prolex:Pivot ;
+                rdfs:label "is part of"@en .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  https://prolexbase.univ-oran.dz/ontology#collocationLabel
+prolex:collocationLabel rdf:type owl:DatatypeProperty ;
+                        rdfs:subPropertyOf owl:topDataProperty ;
+                        rdfs:domain prolex:Collocation ;
+                        rdfs:range xsd:string .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#dialectName
+prolex:dialectName rdf:type owl:DatatypeProperty ;
+                   rdfs:domain prolex:Dialect ;
+                   rdfs:range xsd:string .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#frequencyValue
+prolex:frequencyValue rdf:type owl:DatatypeProperty ;
+                      rdfs:domain prolex:TemporalFrequency ;
+                      rdfs:range xsd:float .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#genderValue
+prolex:genderValue rdf:type owl:DatatypeProperty ;
+                   rdfs:subPropertyOf owl:topDataProperty ;
+                   rdfs:domain prolex:Morphology ;
+                   rdfs:range xsd:string .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#languageISO
+prolex:languageISO rdf:type owl:DatatypeProperty ;
+                   rdfs:domain prolex:Language ;
+                   rdfs:range xsd:string .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#languageName
+prolex:languageName rdf:type owl:DatatypeProperty ;
+                    rdfs:domain prolex:Language ;
+                    rdfs:range xsd:string .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#lexicalLabel
+prolex:lexicalLabel rdf:type owl:DatatypeProperty ;
+                    rdfs:domain prolex:LexicalEntry ;
+                    rdfs:range rdf:langString .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#lexicalType
+prolex:lexicalType rdf:type owl:DatatypeProperty ;
+                   rdfs:subPropertyOf owl:topDataProperty ;
+                   rdfs:domain prolex:LexicalEntry ;
+                   rdfs:range xsd:string .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#numberValue
+prolex:numberValue rdf:type owl:DatatypeProperty ;
+                   rdfs:subPropertyOf owl:topDataProperty ;
+                   rdfs:domain prolex:Morphology ;
+                   rdfs:range xsd:string .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#personValue
+prolex:personValue rdf:type owl:DatatypeProperty ;
+                   rdfs:subPropertyOf owl:topDataProperty ;
+                   rdfs:domain prolex:Morphology ;
+                   rdfs:range xsd:string .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#restrictionValue
+prolex:restrictionValue rdf:type owl:DatatypeProperty ;
+                        rdfs:subPropertyOf owl:topDataProperty ;
+                        rdfs:domain prolex:AccessibilityContext ;
+                        rdfs:range xsd:integer .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#scriptName
+prolex:scriptName rdf:type owl:DatatypeProperty ;
+                  rdfs:domain prolex:Script ;
+                  rdfs:range xsd:string .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#tamValue
+prolex:tamValue rdf:type owl:DatatypeProperty ;
+                rdfs:subPropertyOf owl:topDataProperty ;
+                rdfs:domain prolex:Morphology ;
+                rdfs:range xsd:string .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#typeLabel
+prolex:typeLabel rdf:type owl:DatatypeProperty ;
+                 rdfs:domain prolex:Type ;
+                 rdfs:range xsd:string .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#writtenForm
+prolex:writtenForm rdf:type owl:DatatypeProperty ;
+                   rdfs:subPropertyOf ontolex:representation ;
+                   rdfs:domain prolex:LexicalEntry ;
+                   rdfs:range rdf:langString .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#yearValue
+prolex:yearValue rdf:type owl:DatatypeProperty ;
+                 rdfs:domain prolex:TemporalFrequency ;
+                 rdfs:range xsd:integer .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  https://prolexbase.univ-oran.dz/ontology#AccessibilityContext
+prolex:AccessibilityContext rdf:type owl:Class ;
+                            rdfs:label "AccessibilityContext"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Alias
+prolex:Alias rdf:type owl:Class ;
+             rdfs:subClassOf prolex:LexicalEntry .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#AliasCategory
+prolex:AliasCategory rdf:type owl:Class ;
+                     rdfs:label "AliasCategory"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Collocation
+prolex:Collocation rdf:type owl:Class ;
+                   rdfs:label "Collocation"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Derivative
+prolex:Derivative rdf:type owl:Class ;
+                  rdfs:subClassOf prolex:LexicalEntry .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Dialect
+prolex:Dialect rdf:type owl:Class ;
+               rdfs:label "Dialect"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Idiom
+prolex:Idiom rdf:type owl:Class ;
+             rdfs:subClassOf prolex:LexicalEntry .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Instance
+prolex:Instance rdf:type owl:Class ;
+                rdfs:subClassOf prolex:LexicalEntry .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Language
+prolex:Language rdf:type owl:Class ;
+                rdfs:label "Language"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#LexicalEntry
+prolex:LexicalEntry rdf:type owl:Class ;
+                    rdfs:subClassOf ontolex:LexicalEntry ;
+                    rdfs:comment "LexicalEntry represents the lexical realization of a Prolexbase pivot in a given language."@en ;
+                    rdfs:label "LexicalEntry"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Morphology
+prolex:Morphology rdf:type owl:Class ;
+                  rdfs:label "Morphology"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Pivot
+prolex:Pivot rdf:type owl:Class ;
+             rdfs:subClassOf skos:Concept ,
+                             ontolex:LexicalConcept ;
+             rdfs:comment "Pivot represents a language-independent conceptual node in Prolexbase used to connect multilingual lexical entries referring to the same proper-name entity. It is aligned as a subclass of ontolex:LexicalConcept for interoperability purposes, while remaining specific to the Prolexbase model. The additional alignment to skos:Concept highlights its multilingual conceptual role."@en ;
+             rdfs:label "Pivot"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Prolexeme
+prolex:Prolexeme rdf:type owl:Class ;
+                 rdfs:subClassOf prolex:LexicalEntry .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Script
+prolex:Script rdf:type owl:Class ;
+              rdfs:label "Script"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#TemporalFrequency
+prolex:TemporalFrequency rdf:type owl:Class ;
+                         rdfs:label "TemporalFrequency"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Terminology
+prolex:Terminology rdf:type owl:Class ;
+                   rdfs:subClassOf prolex:LexicalEntry .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Type
+prolex:Type rdf:type owl:Class ;
+            rdfs:label "Type"@en .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  https://prolexbase.univ-oran.dz/ontology#Dialect_AlgerianArabic
+prolex:Dialect_AlgerianArabic rdf:type owl:NamedIndividual ,
+                                       prolex:Dialect ;
+                              prolex:dialectName "Algerian Arabic" .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_Abbassiyun
+prolex:Form_AR_Abbassiyun rdf:type owl:NamedIndividual ,
+                                   ontolex:Form ;
+                          ontolex:writtenRep "العباسيون"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_Abbassiyun_Alt
+prolex:Form_AR_Abbassiyun_Alt rdf:type owl:NamedIndividual ,
+                                       ontolex:Form ;
+                              ontolex:writtenRep "بنو العباس"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_Abdelkader
+prolex:Form_AR_Abdelkader rdf:type owl:NamedIndividual ,
+                                   ontolex:Form ;
+                          ontolex:writtenRep "الأمير عبد القادر"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_Abdelkader_Alt
+prolex:Form_AR_Abdelkader_Alt rdf:type owl:NamedIndividual ,
+                                       ontolex:Form ;
+                              ontolex:writtenRep "عبدالقادر"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_AhmedBenBella
+prolex:Form_AR_AhmedBenBella rdf:type owl:NamedIndividual ,
+                                      ontolex:Form ;
+                             ontolex:writtenRep "أحمد بن بلة"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_AhmedBenBella_Alt
+prolex:Form_AR_AhmedBenBella_Alt rdf:type owl:NamedIndividual ,
+                                          ontolex:Form ;
+                                 ontolex:writtenRep "احمد بن بلة"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_AlNil
+prolex:Form_AR_AlNil rdf:type owl:NamedIndividual ,
+                              ontolex:Form ;
+                     ontolex:writtenRep "النيل"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_AlQahira
+prolex:Form_AR_AlQahira rdf:type owl:NamedIndividual ,
+                                 ontolex:Form ;
+                        ontolex:writtenRep "القاهرة"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_AlQahira_Alt
+prolex:Form_AR_AlQahira_Alt rdf:type owl:NamedIndividual ,
+                                     ontolex:Form ;
+                            ontolex:writtenRep "قاهرة المعز"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_Aljazair_City_Canonical
+prolex:Form_AR_Aljazair_City_Canonical rdf:type owl:NamedIndividual ,
+                                                ontolex:Form ;
+                                       ontolex:writtenRep "الجزائر"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_Aljazair_City_Dialect
+prolex:Form_AR_Aljazair_City_Dialect rdf:type owl:NamedIndividual ,
+                                              ontolex:Form ;
+                                     ontolex:writtenRep "دزاير"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_Aljazair_Country
+prolex:Form_AR_Aljazair_Country rdf:type owl:NamedIndividual ,
+                                         ontolex:Form ;
+                                ontolex:writtenRep "الجزائر"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_Aljazair_Country_Dialect
+prolex:Form_AR_Aljazair_Country_Dialect rdf:type owl:NamedIndividual ,
+                                                 ontolex:Form ;
+                                        ontolex:writtenRep "دزاير"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_Aljazair_Country_NisbaFem
+prolex:Form_AR_Aljazair_Country_NisbaFem rdf:type owl:NamedIndividual ,
+                                                  ontolex:Form ;
+                                         ontolex:writtenRep "جزائرية"@ar ;
+                                         rdfs:comment "Morphological derivative encoded as ontolex:otherForm (nisba, feminine)."@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_Aljazair_Country_NisbaMasc
+prolex:Form_AR_Aljazair_Country_NisbaMasc rdf:type owl:NamedIndividual ,
+                                                   ontolex:Form ;
+                                          ontolex:writtenRep "جزائري"@ar ;
+                                          rdfs:comment "Morphological derivative encoded as ontolex:otherForm (nisba, masculine)."@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_Misr_Country
+prolex:Form_AR_Misr_Country rdf:type owl:NamedIndividual ,
+                                     ontolex:Form ;
+                            ontolex:writtenRep "مصر"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_Misr_Country_Alt
+prolex:Form_AR_Misr_Country_Alt rdf:type owl:NamedIndividual ,
+                                         ontolex:Form ;
+                                ontolex:writtenRep "جمهورية مصر العربية"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_Misr_Country_NisbaFem
+prolex:Form_AR_Misr_Country_NisbaFem rdf:type owl:NamedIndividual ,
+                                              ontolex:Form ;
+                                     ontolex:writtenRep "مصرية"@ar ;
+                                     rdfs:comment "Morphological derivative encoded as ontolex:otherForm (nisba, feminine)."@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_Misr_Country_NisbaMasc
+prolex:Form_AR_Misr_Country_NisbaMasc rdf:type owl:NamedIndividual ,
+                                               ontolex:Form ;
+                                      ontolex:writtenRep "مصري"@ar ;
+                                      rdfs:comment "Morphological derivative encoded as ontolex:otherForm (nisba, masculine)."@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_Umawiyyun
+prolex:Form_AR_Umawiyyun rdf:type owl:NamedIndividual ,
+                                  ontolex:Form ;
+                         ontolex:writtenRep "الأمويون"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_Umawiyyun_Alt
+prolex:Form_AR_Umawiyyun_Alt rdf:type owl:NamedIndividual ,
+                                      ontolex:Form ;
+                             ontolex:writtenRep "بنو أمية"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_Wahran
+prolex:Form_AR_Wahran rdf:type owl:NamedIndividual ,
+                               ontolex:Form ;
+                      ontolex:writtenRep "وهران"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_Wahran_Dialect
+prolex:Form_AR_Wahran_Dialect rdf:type owl:NamedIndividual ,
+                                       ontolex:Form ;
+                              ontolex:writtenRep "وَهرَن"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_AR_Wahran_Nisba
+prolex:Form_AR_Wahran_Nisba rdf:type owl:NamedIndividual ,
+                                     ontolex:Form ;
+                            ontolex:writtenRep "وهراني"@ar ;
+                            rdfs:comment "Morphological derivative encoded as ontolex:otherForm (nisba)."@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_EN_Abbasids
+prolex:Form_EN_Abbasids rdf:type owl:NamedIndividual ,
+                                 ontolex:Form ;
+                        ontolex:writtenRep "Abbasids"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_EN_Cairo
+prolex:Form_EN_Cairo rdf:type owl:NamedIndividual ,
+                              ontolex:Form ;
+                     ontolex:writtenRep "Cairo"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_EN_Egypt
+prolex:Form_EN_Egypt rdf:type owl:NamedIndividual ,
+                              ontolex:Form ;
+                     ontolex:writtenRep "Egypt"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_EN_Nile
+prolex:Form_EN_Nile rdf:type owl:NamedIndividual ,
+                             ontolex:Form ;
+                    ontolex:writtenRep "Nile"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_EN_Umayyads
+prolex:Form_EN_Umayyads rdf:type owl:NamedIndividual ,
+                                 ontolex:Form ;
+                        ontolex:writtenRep "Umayyads"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_FR_AhmedBenBella
+prolex:Form_FR_AhmedBenBella rdf:type owl:NamedIndividual ,
+                                      ontolex:Form ;
+                             ontolex:writtenRep "Ahmed Ben Bella"@fr .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_FR_Alger_Alt
+prolex:Form_FR_Alger_Alt rdf:type owl:NamedIndividual ,
+                                  ontolex:Form ;
+                         ontolex:writtenRep "Alger-ville"@fr .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_FR_Alger_Canonical
+prolex:Form_FR_Alger_Canonical rdf:type owl:NamedIndividual ,
+                                        ontolex:Form ;
+                               ontolex:writtenRep "Alger"@fr .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_FR_Algerie
+prolex:Form_FR_Algerie rdf:type owl:NamedIndividual ,
+                                ontolex:Form ;
+                       ontolex:writtenRep "Algérie"@fr .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Form_FR_Oran
+prolex:Form_FR_Oran rdf:type owl:NamedIndividual ,
+                             ontolex:Form ;
+                    ontolex:writtenRep "Oran"@fr .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Language_AR
+prolex:Language_AR rdf:type owl:NamedIndividual ,
+                            prolex:Language ;
+                   prolex:hasScript prolex:Script_Arabic ;
+                   prolex:languageISO "ar" ;
+                   prolex:languageName "Arabic" .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Language_EN
+prolex:Language_EN rdf:type owl:NamedIndividual ,
+                            prolex:Language ;
+                   prolex:hasScript prolex:Script_Latin ;
+                   prolex:languageISO "en" ;
+                   prolex:languageName "English" .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Language_FR
+prolex:Language_FR rdf:type owl:NamedIndividual ,
+                            prolex:Language ;
+                   prolex:hasScript prolex:Script_Latin ;
+                   prolex:languageISO "fr" ;
+                   prolex:languageName "French" .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#LexicalEntry_AR_Abbassiyun
+prolex:LexicalEntry_AR_Abbassiyun rdf:type owl:NamedIndividual ,
+                                           prolex:LexicalEntry ;
+                                  ontolex:canonicalForm prolex:Form_AR_Abbassiyun ;
+                                  ontolex:otherForm prolex:Form_AR_Abbassiyun_Alt ;
+                                  prolex:hasLanguage prolex:Language_AR ;
+                                  prolex:isLexicalEntryOf prolex:Pivot_Abbasids ;
+                                  prolex:lexicalLabel "العباسيون"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#LexicalEntry_AR_Abdelkader
+prolex:LexicalEntry_AR_Abdelkader rdf:type owl:NamedIndividual ,
+                                           prolex:LexicalEntry ;
+                                  ontolex:canonicalForm prolex:Form_AR_Abdelkader ;
+                                  ontolex:otherForm prolex:Form_AR_Abdelkader_Alt ;
+                                  prolex:hasLanguage prolex:Language_AR ;
+                                  prolex:isLexicalEntryOf prolex:Pivot_Abdelkader ;
+                                  prolex:lexicalLabel "الأمير عبد القادر"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#LexicalEntry_AR_AhmedBenBella
+prolex:LexicalEntry_AR_AhmedBenBella rdf:type owl:NamedIndividual ,
+                                              prolex:LexicalEntry ;
+                                     ontolex:canonicalForm prolex:Form_AR_AhmedBenBella ;
+                                     ontolex:otherForm prolex:Form_AR_AhmedBenBella_Alt ;
+                                     prolex:hasLanguage prolex:Language_AR ;
+                                     prolex:isLexicalEntryOf prolex:Pivot_AhmedBenBella ;
+                                     prolex:lexicalLabel "أحمد بن بلة"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#LexicalEntry_AR_AlNil
+prolex:LexicalEntry_AR_AlNil rdf:type owl:NamedIndividual ,
+                                      prolex:LexicalEntry ;
+                             ontolex:canonicalForm prolex:Form_AR_AlNil ;
+                             prolex:hasLanguage prolex:Language_AR ;
+                             prolex:isLexicalEntryOf prolex:Pivot_Nile ;
+                             prolex:lexicalLabel "النيل"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#LexicalEntry_AR_AlQahira
+prolex:LexicalEntry_AR_AlQahira rdf:type owl:NamedIndividual ,
+                                         prolex:LexicalEntry ;
+                                ontolex:canonicalForm prolex:Form_AR_AlQahira ;
+                                ontolex:otherForm prolex:Form_AR_AlQahira_Alt ;
+                                prolex:hasLanguage prolex:Language_AR ;
+                                prolex:isLexicalEntryOf prolex:Pivot_Cairo ;
+                                prolex:lexicalLabel "القاهرة"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#LexicalEntry_AR_Aljazair_City
+prolex:LexicalEntry_AR_Aljazair_City rdf:type owl:NamedIndividual ,
+                                              prolex:LexicalEntry ;
+                                     ontolex:canonicalForm prolex:Form_AR_Aljazair_City_Canonical ;
+                                     ontolex:otherForm prolex:Form_AR_Aljazair_City_Dialect ;
+                                     prolex:hasLanguage prolex:Language_AR ;
+                                     prolex:isLexicalEntryOf prolex:Pivot_Algiers ;
+                                     prolex:lexicalLabel "الجزائر"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#LexicalEntry_AR_Aljazair_Country
+prolex:LexicalEntry_AR_Aljazair_Country rdf:type owl:NamedIndividual ,
+                                                 prolex:LexicalEntry ;
+                                        ontolex:canonicalForm prolex:Form_AR_Aljazair_Country ;
+                                        ontolex:otherForm prolex:Form_AR_Aljazair_Country_Dialect ,
+                                                          prolex:Form_AR_Aljazair_Country_NisbaFem ,
+                                                          prolex:Form_AR_Aljazair_Country_NisbaMasc ;
+                                        prolex:hasLanguage prolex:Language_AR ;
+                                        prolex:isLexicalEntryOf prolex:Pivot_Algeria ;
+                                        prolex:lexicalLabel "الجزائر"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#LexicalEntry_AR_Misr_Country
+prolex:LexicalEntry_AR_Misr_Country rdf:type owl:NamedIndividual ,
+                                             prolex:LexicalEntry ;
+                                    ontolex:canonicalForm prolex:Form_AR_Misr_Country ;
+                                    ontolex:otherForm prolex:Form_AR_Misr_Country_Alt ,
+                                                      prolex:Form_AR_Misr_Country_NisbaFem ,
+                                                      prolex:Form_AR_Misr_Country_NisbaMasc ;
+                                    prolex:hasLanguage prolex:Language_AR ;
+                                    prolex:isLexicalEntryOf prolex:Pivot_Egypt ;
+                                    prolex:lexicalLabel "مصر"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#LexicalEntry_AR_Umawiyyun
+prolex:LexicalEntry_AR_Umawiyyun rdf:type owl:NamedIndividual ,
+                                          prolex:LexicalEntry ;
+                                 ontolex:canonicalForm prolex:Form_AR_Umawiyyun ;
+                                 ontolex:otherForm prolex:Form_AR_Umawiyyun_Alt ;
+                                 prolex:hasLanguage prolex:Language_AR ;
+                                 prolex:isLexicalEntryOf prolex:Pivot_Omayyads ;
+                                 prolex:lexicalLabel "الأمويون"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#LexicalEntry_AR_Wahran
+prolex:LexicalEntry_AR_Wahran rdf:type owl:NamedIndividual ,
+                                       prolex:LexicalEntry ;
+                              ontolex:canonicalForm prolex:Form_AR_Wahran ;
+                              ontolex:otherForm prolex:Form_AR_Wahran_Dialect ,
+                                                prolex:Form_AR_Wahran_Nisba ;
+                              prolex:hasLanguage prolex:Language_AR ;
+                              prolex:isLexicalEntryOf prolex:Pivot_Oran ;
+                              prolex:lexicalLabel "وهران"@ar .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#LexicalEntry_EN_Abbasids
+prolex:LexicalEntry_EN_Abbasids rdf:type owl:NamedIndividual ,
+                                         prolex:LexicalEntry ;
+                                ontolex:canonicalForm prolex:Form_EN_Abbasids ;
+                                prolex:hasLanguage prolex:Language_EN ;
+                                prolex:isLexicalEntryOf prolex:Pivot_Abbasids ;
+                                prolex:lexicalLabel "Abbasids"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#LexicalEntry_EN_Cairo
+prolex:LexicalEntry_EN_Cairo rdf:type owl:NamedIndividual ,
+                                      prolex:LexicalEntry ;
+                             ontolex:canonicalForm prolex:Form_EN_Cairo ;
+                             prolex:hasLanguage prolex:Language_EN ;
+                             prolex:isLexicalEntryOf prolex:Pivot_Cairo ;
+                             prolex:lexicalLabel "Cairo"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#LexicalEntry_EN_Egypt
+prolex:LexicalEntry_EN_Egypt rdf:type owl:NamedIndividual ,
+                                      prolex:LexicalEntry ;
+                             ontolex:canonicalForm prolex:Form_EN_Egypt ;
+                             prolex:hasLanguage prolex:Language_EN ;
+                             prolex:isLexicalEntryOf prolex:Pivot_Egypt ;
+                             prolex:lexicalLabel "Egypt"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#LexicalEntry_EN_Nile
+prolex:LexicalEntry_EN_Nile rdf:type owl:NamedIndividual ,
+                                     prolex:LexicalEntry ;
+                            ontolex:canonicalForm prolex:Form_EN_Nile ;
+                            prolex:hasLanguage prolex:Language_EN ;
+                            prolex:isLexicalEntryOf prolex:Pivot_Nile ;
+                            prolex:lexicalLabel "Nile"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#LexicalEntry_EN_Umayyads
+prolex:LexicalEntry_EN_Umayyads rdf:type owl:NamedIndividual ,
+                                         prolex:LexicalEntry ;
+                                ontolex:canonicalForm prolex:Form_EN_Umayyads ;
+                                prolex:hasLanguage prolex:Language_EN ;
+                                prolex:isLexicalEntryOf prolex:Pivot_Omayyads ;
+                                prolex:lexicalLabel "Umayyads"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#LexicalEntry_FR_AhmedBenBella
+prolex:LexicalEntry_FR_AhmedBenBella rdf:type owl:NamedIndividual ,
+                                              prolex:LexicalEntry ;
+                                     ontolex:canonicalForm prolex:Form_FR_AhmedBenBella ;
+                                     prolex:hasLanguage prolex:Language_FR ;
+                                     prolex:isLexicalEntryOf prolex:Pivot_AhmedBenBella ;
+                                     prolex:lexicalLabel "Ahmed Ben Bella"@fr .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#LexicalEntry_FR_Alger
+prolex:LexicalEntry_FR_Alger rdf:type owl:NamedIndividual ,
+                                      prolex:LexicalEntry ;
+                             ontolex:canonicalForm prolex:Form_FR_Alger_Canonical ;
+                             ontolex:otherForm prolex:Form_FR_Alger_Alt ;
+                             prolex:hasLanguage prolex:Language_FR ;
+                             prolex:hasTemporalFrequency prolex:TF_Alger_2024 ;
+                             prolex:isLexicalEntryOf prolex:Pivot_Algiers ;
+                             prolex:lexicalLabel "Alger"@fr .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#LexicalEntry_FR_Algerie
+prolex:LexicalEntry_FR_Algerie rdf:type owl:NamedIndividual ,
+                                        prolex:LexicalEntry ;
+                               ontolex:canonicalForm prolex:Form_FR_Algerie ;
+                               prolex:hasLanguage prolex:Language_FR ;
+                               prolex:isLexicalEntryOf prolex:Pivot_Algeria ;
+                               prolex:lexicalLabel "Algérie"@fr .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#LexicalEntry_FR_Oran
+prolex:LexicalEntry_FR_Oran rdf:type owl:NamedIndividual ,
+                                     prolex:LexicalEntry ;
+                            ontolex:canonicalForm prolex:Form_FR_Oran ;
+                            prolex:hasLanguage prolex:Language_FR ;
+                            prolex:isLexicalEntryOf prolex:Pivot_Oran ;
+                            prolex:lexicalLabel "Oran"@fr .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Pivot_Abbasids
+prolex:Pivot_Abbasids rdf:type owl:NamedIndividual ,
+                               prolex:Pivot ;
+                      prolex:hasType prolex:Type_Dynasty ;
+                      rdfs:label "Abbasid dynasty (concept)"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Pivot_Abdelkader
+prolex:Pivot_Abdelkader rdf:type owl:NamedIndividual ,
+                                 prolex:Pivot ;
+                        prolex:hasType prolex:Type_Anthroponym ;
+                        rdfs:label "Emir Abdelkader (concept)"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Pivot_AhmedBenBella
+prolex:Pivot_AhmedBenBella rdf:type owl:NamedIndividual ,
+                                    prolex:Pivot ;
+                           prolex:hasType prolex:Type_Anthroponym ;
+                           rdfs:label "Ahmed Ben Bella (concept)"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Pivot_Alger
+prolex:Pivot_Alger rdf:type owl:NamedIndividual ,
+                            prolex:Pivot ;
+                   prolex:hasType prolex:Type_City ;
+                   rdfs:label "Alger (French concept label variant)"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Pivot_Algeria
+prolex:Pivot_Algeria rdf:type owl:NamedIndividual ,
+                              prolex:Pivot ;
+                     prolex:hasMeronym prolex:Pivot_Algiers ;
+                     prolex:hasType prolex:Type_Country ;
+                     rdfs:label "Algeria (concept)"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Pivot_Algiers
+prolex:Pivot_Algiers rdf:type owl:NamedIndividual ,
+                              prolex:Pivot ;
+                     prolex:accessibleVia prolex:Pivot_Algeria ;
+                     prolex:hasSynonym prolex:Pivot_Alger ;
+                     prolex:hasType prolex:Type_City ;
+                     rdfs:label "Algiers (concept)"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Pivot_Cairo
+prolex:Pivot_Cairo rdf:type owl:NamedIndividual ,
+                            prolex:Pivot ;
+                   prolex:accessibleVia prolex:Pivot_Egypt ;
+                   prolex:hasType prolex:Type_City ;
+                   rdfs:label "Cairo (concept)"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Pivot_Egypt
+prolex:Pivot_Egypt rdf:type owl:NamedIndividual ,
+                            prolex:Pivot ;
+                   prolex:hasMeronym prolex:Pivot_Cairo ;
+                   prolex:hasType prolex:Type_Country ;
+                   rdfs:label "Egypt (concept)"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Pivot_Nile
+prolex:Pivot_Nile rdf:type owl:NamedIndividual ,
+                           prolex:Pivot ;
+                  prolex:hasType prolex:Type_Hydronym ;
+                  rdfs:label "Nile (concept)"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Pivot_Omayyads
+prolex:Pivot_Omayyads rdf:type owl:NamedIndividual ,
+                               prolex:Pivot ;
+                      prolex:hasType prolex:Type_Dynasty ;
+                      rdfs:label "Umayyad dynasty (concept)"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Pivot_Oran
+prolex:Pivot_Oran rdf:type owl:NamedIndividual ,
+                           prolex:Pivot ;
+                  prolex:accessibleVia prolex:Pivot_Algeria ;
+                  prolex:hasType prolex:Type_City ;
+                  rdfs:label "Oran (concept)"@en .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Script_Arabic
+prolex:Script_Arabic rdf:type owl:NamedIndividual ,
+                              prolex:Script ;
+                     prolex:scriptName "Arabic script" .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Script_Latin
+prolex:Script_Latin rdf:type owl:NamedIndividual ,
+                             prolex:Script ;
+                    prolex:scriptName "Latin script" .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#TF_Alger_2024
+prolex:TF_Alger_2024 rdf:type owl:NamedIndividual ,
+                              prolex:TemporalFrequency ;
+                     prolex:frequencyValue "1.0"^^xsd:float ;
+                     prolex:yearValue 2024 .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Type_Anthroponym
+prolex:Type_Anthroponym rdf:type owl:NamedIndividual ,
+                                 prolex:Type ;
+                        prolex:typeLabel "Anthroponym" .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Type_City
+prolex:Type_City rdf:type owl:NamedIndividual ,
+                          prolex:Type ;
+                 prolex:typeLabel "City" .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Type_Country
+prolex:Type_Country rdf:type owl:NamedIndividual ,
+                             prolex:Type ;
+                    prolex:typeLabel "Country" .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Type_Dynasty
+prolex:Type_Dynasty rdf:type owl:NamedIndividual ,
+                             prolex:Type ;
+                    prolex:typeLabel "Dynasty" .
+
+
+###  https://prolexbase.univ-oran.dz/ontology#Type_Hydronym
+prolex:Type_Hydronym rdf:type owl:NamedIndividual ,
+                              prolex:Type ;
+                     prolex:typeLabel "Hydronym" .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi

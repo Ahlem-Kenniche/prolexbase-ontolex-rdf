@@ -1,0 +1,13 @@
+Metric,Value,Scope
+Total RDF Triples,6988636,Generated RDF graph
+Pivots,73863,Source database and RDF graph
+Source Prolexemes,231408,Source database snapshot
+Generated Lexical-Entry Resources,417013,Generated RDF graph; includes prolexemes and materialized form-level entries
+Arabic Forms,178790,Generated RDF graph
+Canonical Forms,229944,Generated RDF graph
+Other Forms,187069,Generated RDF graph
+Derivative Forms,42401,Source database snapshot and generated RDF graph
+Inflected Instances,approximately 483475,Source database snapshot
+Alias Forms,16645,Source database snapshot and generated RDF graph
+Cross Lingual Links,3805724,Generated RDF graph
+Frequency Entries,271853,Source database snapshot
