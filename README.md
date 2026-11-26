@@ -1,104 +1,33 @@
-# Prolexbase OWL/RDF Transformation
+# Prolexbase: OntoLex-Lemon-aligned Linked Open Data
+Reproducibility supplement for *Conceptual Re-Engineering of a Multilingual Proper-Name Database into OntoLex-Lemon-Aligned Linked Open Data: The Prolexbase Case*. Aligned with the revised manuscript (26 November 2026) and its point-by-point response to reviewers, using the final section, table and figure numbering. Manuscript ID: PAPER023034. The supplement does not redistribute either document.
 
-This repository contains an academic review package for transforming the Prolexbase relational linguistic database into an OWL/RDF lexical resource aligned with OntoLex-Lemon and SKOS.
+## Evaluated resource
+Audited SQL snapshot: 30 September 2026. 73,863 pivots, 229,944 prolexemes (140,104 non-NULL labels), 42,401 derivative source rows, 481,748 instances, 16,645 aliases, one idiom and one terminology row. Source reconciliation: 769,800 typed lexical resources and 940 provenance records. Evaluated RDF graph: 12,874,966 explicit statements; 270,314 Frequency_ISO observations; 235 complete nisba paradigms.
 
-The project converts relational lexical data into Semantic Web representations that can be queried using SPARQL and reused as Linked Open Lexical Data (LLOD).
+## Repository guide
+| Manuscript section | Directory | Material |
+|---|---|---|
+| 3.2, 6.2 | experiments/M1_sql_rdf_audit | SQL census, named label completeness, supplementary source audits |
+| 6.6 | experiments/M2_external_comparison | Executed queries, 180 HTTP measurements, 27 warm-ups, JSON results and matching audits |
+| 4.5, 6.2 | experiments/M3_morphology | Morphological mapping and source provenance checks |
+| 6.4 | experiments/M5_competency_questions | Ten competency questions and recorded CQ6 results |
+| 6.3 | experiments/M6_owl_validation | Experimental axioms, SHACL profiles, HermiT results and screenshot evidence |
+| 6.1, 6.5 | experiments/M7_graphdb_performance | Original benchmark queries, raw observations, recalculated Table 8, load/memory evidence |
+| 4.6 | experiments/M8_temporal_frequency | Frequency_ISO queries |
+| 5 | generation | Conversion and reconstruction scripts; vocabulary declarations in source tools |
+| 5.3 | supplementary/examples | Representative Cairo Turtle extract (27 triples) |
+| 4.2–4.6, 5.3 | supplementary/data_samples | Extracted RDF vocabulary, paired Cairo SQL/RDF examples, source correspondence and verification queries |
+| 6.3 | supplementary/ontology_validation | Read-only structural and asserted-subclass checks |
+M4 transfer conditions are described in the manuscript; no cross-resource conversion experiment is claimed.
 
-## Repository structure
+## Reproduction and limitations
+Use an authorized SQL snapshot and RDF repository, disable inference for explicit audits, and configure local connection settings. Conversion and reconstruction scripts are provided; end-to-end regeneration of the evaluated graph has not been independently verified. M2 includes the executed HTTP queries, raw measurements and responses for all nine workloads. The native TXT and Turtle reports for the 217,926-triple pySHACL module are included. The strict and partitioned native SHACL reports and 235-paradigm HermiT trace remain unavailable here. Evidence is organized by validation scope (source audits, RDF queries, OWL extracts and deployment measurements). The supplement documents recorded experiments and their respective validation scopes. The limited paired examples are documented with source fingerprints and verification scope in `supplementary/data_samples/README.md`. Large data-bearing extracts, full SQL/TriG, manuscripts and reviewer correspondence are not redistributed. Check Prolexbase licensing and institutional authorization before publication or reuse; this supplement does not grant additional rights.
 
-```text
-prolexbase-owl-transformation/
-├── config.example.yaml
-├── requirements.txt
-├── LICENSE
-├── LICENSE-PROLEXBASE.md
-├── CITATION.cff
-├── DATA_STATEMENT.md
-├── ontology/
-│   └── prolexbase-ontolex.ttl
-├── rdf/
-│   ├── sample.ttl
-│   └── README.md
-├── scripts/
-│   └── generate_rdf.py
-├── sparql/
-│   ├── CQ1.rq ... CQ10.rq
-│   └── R1.rq ... R9.rq
-├── results/
-│   ├── competency_question_outputs.md
-│   ├── quantitative_results.csv
-│   └── screenshots/
-├── docs/
-│   └── reproduction_guide.md
-└── database/
-    └── README.md
-```
+## Citation, licensing and reproduction
+See `CITATION.cff`, `LICENSE`, `LICENSE-PROLEXBASE.md`, `DATA_STATEMENT.md` and `docs/reproduction_guide.md`. The MIT notice is retained for the originally licensed generator and associated documentation; it does not grant additional rights over other material.
 
-## Technologies
+## Integrity
+Run `sha256sum -c SHA256SUMS.txt` from the repository root. See `EVIDENCE_STATUS.md` and `MANUSCRIPT_CROSSWALK.md` for scope, provenance and manuscript locations.
 
-- Python
-- MySQL
-- RDF / OWL
-- OntoLex-Lemon
-- SKOS
-- SPARQL
-- GraphDB or Apache Jena Fuseki
-- Protégé
-
-## Workflow
-
-1. Extract data from the Prolexbase relational database.
-2. Transform relational data into RDF/OWL.
-3. Align lexical resources with OntoLex-Lemon and SKOS.
-4. Generate Turtle (`.ttl`) files.
-5. Load RDF data into GraphDB or Apache Jena Fuseki.
-6. Execute SPARQL competency questions.
-7. Validate the generated lexical resource.
-
-## Source database snapshot
-
-The full Prolexbase snapshot used in the associated article contains:
-
-- 73,863 conceptual pivots
-- 231,408 prolexemes
-- 42,401 derivatives
-- approximately 483,475 inflected instances
-- 271,853 frequency entries
-
-## Generated RDF graph statistics
-
-The complete generated RDF graph reported in the article contains:
-
-- 6,988,636 RDF triples
-- 73,863 pivots
-- 417,013 generated lexical-entry resources, including prolexemes and materialized form-level entries
-- 178,790 Arabic forms
-- 229,944 canonical forms
-- 187,069 other forms
-- 42,401 derivative forms
-- 16,645 aliases
-- 3,805,724 multilingual links
-
-The value 417,013 does not correspond one-to-one to the number of relational prolexemes. It includes RDF resources materialized from prolexeme rows as well as from derivative and instance-level tables.
-
-## Quick start
-
-```bash
-pip install -r requirements.txt
-cp config.example.yaml config.yaml
-python scripts/generate_rdf.py --config config.yaml
-```
-
-The local file `config.yaml` is ignored by Git and should contain your private MySQL credentials.
-
-## RDF dataset note
-
-The complete generated RDF file `prolexbase-full.ttl` is intentionally not included in this Git-ready package because it is large. A valid sample is provided in `rdf/sample.ttl`. The complete RDF file should be hosted separately using Git LFS, Zenodo, ORTOLANG, Figshare, Hugging Face Datasets, or another research data repository.
-
-## Reproducibility
-
-See `docs/reproduction_guide.md` for installation, RDF generation, GraphDB loading, Protégé visualization, and SPARQL query execution instructions.
-
-## License and data statement
-
-The transformation scripts are released under the MIT License. Prolexbase-derived sample data and RDF/Turtle files follow the LGPL terms of the original Prolexbase resource. See `LICENSE`, `LICENSE-PROLEXBASE.md` and `DATA_STATEMENT.md` for details.
+## Supplementary visual evidence
+The M2 `workbench_evidence/` directory contains 27 indexed screenshots. CQ6 has a recorded TSV result and reported Workbench time, not a dedicated screenshot.

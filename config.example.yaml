@@ -1,8 +1,0 @@
-database:
-  host: "localhost"
-  user: "your_username"
-  password: "your_password"
-  name: "your_local_prolexbase_database"
-
-output:
-  rdf_file: "rdf/prolexbase-full.ttl"

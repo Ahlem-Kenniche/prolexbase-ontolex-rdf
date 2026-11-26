@@ -1,0 +1,7 @@
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+SELECT ?year ?sourceCode ?category WHERE {
+  ?observation a prolex:TemporalFrequency ;
+    prolex:observedProlexeme prolex:LexicalEntry_prolexeme_arb_20610 ;
+    prolex:yearValue ?year ; prolex:sourceFrequencyCode ?sourceCode ;
+    prolex:hasFrequencyCategory ?category .
+} ORDER BY ?year

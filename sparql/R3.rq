@@ -1,6 +1,0 @@
-PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
-
-SELECT (COUNT(?entry) AS ?numberOfLexicalEntries)
-WHERE {
-  ?entry a prolex:LexicalEntry .
-}

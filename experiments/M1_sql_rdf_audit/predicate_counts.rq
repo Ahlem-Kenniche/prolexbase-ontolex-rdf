@@ -1,0 +1,1 @@
+SELECT ?predicate (COUNT(*) AS ?statements) WHERE { ?s ?predicate ?o } GROUP BY ?predicate ORDER BY DESC(?statements)

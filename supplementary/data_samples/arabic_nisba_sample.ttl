@@ -1,0 +1,132 @@
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix prolex: <https://prolexbase.univ-oran.dz/ontology#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+prolex:LexicalEntry_derivative_arb_1481 a prolex:SourceDerivativeRecord ;
+    rdfs:label "قاهرية"@ar ;
+    prolex:sourceDerivativeCategory prolex:DerivativeCategory_24 ;
+    prolex:sourceDerivativeCategoryId 24 ;
+    prolex:sourceForm prolex:Form_derivative_arb_1481 ;
+    prolex:sourceLanguage prolex:Language_arb ;
+    prolex:sourceLexicalEntry prolex:LexicalEntry_derivative_arb_1480 ;
+    prolex:sourceLexicalLabel "قاهرية"@ar ;
+    prolex:sourceLexicalType "derivative" ;
+    prolex:sourcePivot prolex:Pivot_46763 .
+
+prolex:LexicalEntry_derivative_arb_1482 a prolex:SourceDerivativeRecord ;
+    rdfs:label "قاهريون"@ar ;
+    prolex:sourceDerivativeCategory prolex:DerivativeCategory_25 ;
+    prolex:sourceDerivativeCategoryId 25 ;
+    prolex:sourceForm prolex:Form_derivative_arb_1482 ;
+    prolex:sourceLanguage prolex:Language_arb ;
+    prolex:sourceLexicalEntry prolex:LexicalEntry_derivative_arb_1480 ;
+    prolex:sourceLexicalLabel "قاهريون"@ar ;
+    prolex:sourceLexicalType "derivative" ;
+    prolex:sourcePivot prolex:Pivot_46763 .
+
+prolex:LexicalEntry_derivative_arb_1483 a prolex:SourceDerivativeRecord ;
+    rdfs:label "قاهريين"@ar ;
+    prolex:sourceDerivativeCategory prolex:DerivativeCategory_25 ;
+    prolex:sourceDerivativeCategoryId 25 ;
+    prolex:sourceForm prolex:Form_derivative_arb_1483 ;
+    prolex:sourceLanguage prolex:Language_arb ;
+    prolex:sourceLexicalEntry prolex:LexicalEntry_derivative_arb_1480 ;
+    prolex:sourceLexicalLabel "قاهريين"@ar ;
+    prolex:sourceLexicalType "derivative" ;
+    prolex:sourcePivot prolex:Pivot_46763 .
+
+prolex:LexicalEntry_derivative_arb_1484 a prolex:SourceDerivativeRecord ;
+    rdfs:label "قاهريات"@ar ;
+    prolex:sourceDerivativeCategory prolex:DerivativeCategory_26 ;
+    prolex:sourceDerivativeCategoryId 26 ;
+    prolex:sourceForm prolex:Form_derivative_arb_1484 ;
+    prolex:sourceLanguage prolex:Language_arb ;
+    prolex:sourceLexicalEntry prolex:LexicalEntry_derivative_arb_1480 ;
+    prolex:sourceLexicalLabel "قاهريات"@ar ;
+    prolex:sourceLexicalType "derivative" ;
+    prolex:sourcePivot prolex:Pivot_46763 .
+
+prolex:DerivativeCategory_23 a prolex:DerivativeCategory ;
+    rdfs:label "Adjectif masculin relationnel"@fr ;
+    prolex:categoryCode 23 .
+
+prolex:DerivativeCategory_24 a prolex:DerivativeCategory ;
+    rdfs:label "Adjective feminin relationel"@fr ;
+    prolex:categoryCode 24 .
+
+prolex:DerivativeCategory_26 a prolex:DerivativeCategory ;
+    rdfs:label "Pluriel feminin"@fr ;
+    prolex:categoryCode 26 .
+
+prolex:Form_derivative_arb_1480 a ontolex:Form ;
+    ontolex:writtenRep "قاهري"@ar ;
+    prolex:formType "derivative" .
+
+prolex:Form_prolexeme_arb_20610 a ontolex:Form ;
+    ontolex:writtenRep "القاهرة"@ar ;
+    prolex:formType "prolexeme" .
+
+prolex:Script_4 a prolex:Script ;
+    prolex:scriptName "Arabic"@en,
+        "arabe"@fr .
+
+prolex:Type_23 a prolex:Type ;
+    prolex:typeLabel "city"@en,
+        "Ville"@fr .
+
+prolex:DerivativeCategory_25 a prolex:DerivativeCategory ;
+    rdfs:label "Pluriel masculin"@fr ;
+    prolex:categoryCode 25 .
+
+prolex:Form_derivative_arb_1481 a ontolex:Form ;
+    ontolex:writtenRep "قاهرية"@ar ;
+    prolex:formType "derivative" .
+
+prolex:Form_derivative_arb_1482 a ontolex:Form ;
+    ontolex:writtenRep "قاهريون"@ar ;
+    prolex:formType "derivative" .
+
+prolex:Form_derivative_arb_1483 a ontolex:Form ;
+    ontolex:writtenRep "قاهريين"@ar ;
+    prolex:formType "derivative" .
+
+prolex:Form_derivative_arb_1484 a ontolex:Form ;
+    ontolex:writtenRep "قاهريات"@ar ;
+    prolex:formType "derivative" .
+
+prolex:LexicalEntry_prolexeme_arb_20610 a prolex:LexicalEntry,
+        prolex:Prolexeme ;
+    ontolex:canonicalForm prolex:Form_prolexeme_arb_20610 ;
+    ontolex:denotes prolex:Pivot_46763 ;
+    prolex:hasLanguage prolex:Language_arb ;
+    prolex:isLexicalEntryOf prolex:Pivot_46763 ;
+    prolex:lexicalType "prolexeme" .
+
+prolex:LexicalEntry_derivative_arb_1480 a prolex:Derivative,
+        prolex:LexicalEntry ;
+    rdfs:label "قاهري"@ar ;
+    ontolex:canonicalForm prolex:Form_derivative_arb_1480 ;
+    ontolex:otherForm prolex:Form_derivative_arb_1481,
+        prolex:Form_derivative_arb_1482,
+        prolex:Form_derivative_arb_1483,
+        prolex:Form_derivative_arb_1484 ;
+    prolex:hasDerivativeCategory prolex:DerivativeCategory_23 ;
+    prolex:hasLanguage prolex:Language_arb ;
+    prolex:isLexicalEntryOf prolex:Pivot_46763 ;
+    prolex:lexicalLabel "قاهري"@ar ;
+    prolex:lexicalType "derivative" ;
+    prolex:sourceDerivativeCategoryId 23 .
+
+prolex:Language_arb a prolex:Language ;
+    prolex:hasScript prolex:Script_4 ;
+    prolex:languageISO "arb" ;
+    prolex:languageName "Arabic"@en .
+
+prolex:Pivot_46763 a prolex:Pivot ;
+    rdfs:label "Pivot_46763" ;
+    ontolex:isDenotedBy prolex:LexicalEntry_prolexeme_arb_20610 ;
+    prolex:hasLexicalEntry prolex:LexicalEntry_derivative_arb_1480,
+        prolex:LexicalEntry_prolexeme_arb_20610 ;
+    prolex:hasType prolex:Type_23 .
+

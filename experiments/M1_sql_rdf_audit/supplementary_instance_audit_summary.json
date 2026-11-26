@@ -1,0 +1,33 @@
+{
+  "source": "AUDIT_CIBLE_SQL_RDF_RESULTATS.csv",
+  "scope": "Targeted source-to-RDF correspondence audit; non-random selection; recorded results",
+  "results": [
+    {
+      "language": "arb",
+      "status": "OK",
+      "count": 10
+    },
+    {
+      "language": "eng",
+      "status": "OK",
+      "count": 6
+    },
+    {
+      "language": "fra",
+      "status": "OK",
+      "count": 13
+    },
+    {
+      "language": "pol",
+      "status": "OK",
+      "count": 14
+    },
+    {
+      "language": "srp",
+      "status": "OK",
+      "count": 10
+    }
+  ],
+  "total": 53,
+  "raw_data_policy": "lexical rows withheld pending redistribution permission"
+}

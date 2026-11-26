@@ -1,0 +1,6 @@
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT (COUNT(DISTINCT ?pivot) AS ?n) WHERE {
+    ?ar a prolex:Prolexeme ; prolex:hasLanguage prolex:Language_arb ; ontolex:denotes ?pivot .
+    ?fr a prolex:Prolexeme ; prolex:hasLanguage prolex:Language_fra ; ontolex:denotes ?pivot .
+ }

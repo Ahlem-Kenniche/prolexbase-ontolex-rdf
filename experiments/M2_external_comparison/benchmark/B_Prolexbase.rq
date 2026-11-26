@@ -1,0 +1,1 @@
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#> PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#> SELECT DISTINCT ?region ?label WHERE { prolex:Pivot_27 prolex:hasMeronym ?region . ?region prolex:hasType prolex:Type_28 . ?entry ontolex:denotes ?region ; ontolex:canonicalForm ?form . ?form ontolex:writtenRep ?label . FILTER(LANG(?label) = "fr") } ORDER BY ?label

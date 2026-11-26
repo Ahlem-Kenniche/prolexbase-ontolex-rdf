@@ -1,0 +1,12 @@
+*.sql.gz
+*.trig
+*.zip
+__pycache__/
+.env
+resultats_partitions/
+
+config.yaml
+*.sql.dump
+*.trig.gz
+*.log
+AUDIT_SERBE_3229_DIVERGENCES_SQL.csv

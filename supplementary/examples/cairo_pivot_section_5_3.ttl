@@ -1,0 +1,34 @@
+@prefix prolex:  <https://prolexbase.univ-oran.dz/ontology#> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+
+prolex:Pivot_46763 a prolex:Pivot ;
+    rdfs:label "Pivot_46763" ;
+    prolex:hasType prolex:Type_23 .
+
+prolex:LexicalEntry_prolexeme_arb_20610 a prolex:LexicalEntry, prolex:Prolexeme ;
+    ontolex:denotes prolex:Pivot_46763 ;
+    prolex:hasLanguage prolex:Language_arb ;
+    ontolex:canonicalForm prolex:Form_prolexeme_arb_20610 .
+
+prolex:Form_prolexeme_arb_20610 a ontolex:Form ;
+    ontolex:writtenRep "القاهرة"@ar ;
+    prolex:formType "prolexeme" .
+
+prolex:LexicalEntry_prolexeme_fra_46763 a prolex:LexicalEntry, prolex:Prolexeme ;
+    ontolex:denotes prolex:Pivot_46763 ;
+    prolex:hasLanguage prolex:Language_fra ;
+    ontolex:canonicalForm prolex:Form_prolexeme_fra_46763 .
+
+prolex:Form_prolexeme_fra_46763 a ontolex:Form ;
+    ontolex:writtenRep "Le Caire"@fr ;
+    prolex:formType "prolexeme" .
+
+prolex:LexicalEntry_prolexeme_eng_7702 a prolex:LexicalEntry, prolex:Prolexeme ;
+    ontolex:denotes prolex:Pivot_46763 ;
+    prolex:hasLanguage prolex:Language_eng ;
+    ontolex:canonicalForm prolex:Form_prolexeme_eng_7702 .
+
+prolex:Form_prolexeme_eng_7702 a ontolex:Form ;
+    ontolex:writtenRep "Cairo"@en ;
+    prolex:formType "prolexeme" .

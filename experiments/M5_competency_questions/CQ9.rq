@@ -1,0 +1,12 @@
+# CQ9 — Cross-lingual; Which Arabic and French canonical forms denote the same pivot?
+# Observed 20 (LIMIT 20) row(s); 1.6 s GraphDB Workbench
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT DISTINCT ?pivot ?nomArabe ?nomFrancais WHERE {
+  ?arabe a prolex:Prolexeme ; ontolex:denotes ?pivot ;
+         prolex:hasLanguage prolex:Language_arb ;
+         ontolex:canonicalForm/ontolex:writtenRep ?nomArabe .
+  ?francais a prolex:Prolexeme ; ontolex:denotes ?pivot ;
+            prolex:hasLanguage prolex:Language_fra ;
+            ontolex:canonicalForm/ontolex:writtenRep ?nomFrancais .
+} ORDER BY ?pivot LIMIT 20

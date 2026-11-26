@@ -1,0 +1,6 @@
+﻿id,query,n_measured,min_ms,mean_ms,p50_ms,p95_ms,max_ms,rows_returned
+B1,Arabic–French common pivots,20,599.556,670.8989,680.135,722.94415,724.011,1
+B2,Arabic derivatives grouped by category,20,82.267,99.97105,98.99799999999999,114.5852,119.13,4
+B3,Explicit semantic relations grouped by predicate,20,59.929,75.1831,71.386,96.47135000000003,119.259,3
+B4,Canonical labels for Cairo pivot,20,13.753,21.9369,18.6635,33.26955000000002,47.454,8
+B5,Three-language pivot lookup,20,1110.016,1337.5291,1337.1015,1443.4169,1473.036,20

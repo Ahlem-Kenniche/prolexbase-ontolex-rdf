@@ -1,0 +1,2 @@
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+SELECT ?code (COUNT(DISTINCT ?obs) AS ?observations) WHERE { ?obs a prolex:TemporalFrequency ; prolex:sourceFrequencyCode ?code . } GROUP BY ?code ORDER BY ?code

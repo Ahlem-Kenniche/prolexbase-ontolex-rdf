@@ -1,0 +1,11 @@
+{
+  "triples_to_remove": 10575,
+  "triples_matched_removed": 10575,
+  "missing_count": 0,
+  "missing_examples": [],
+  "triples_to_add": 10596,
+  "lines_scanned": 22506247,
+  "lines_changed": 8930,
+  "grouped_statements_examined": 235,
+  "duration_seconds": 36.49
+}

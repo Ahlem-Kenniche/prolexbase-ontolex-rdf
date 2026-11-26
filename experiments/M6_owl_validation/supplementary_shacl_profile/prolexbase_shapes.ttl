@@ -1,0 +1,26 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix prolex: <https://prolexbase.univ-oran.dz/ontology#> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+
+prolex:LexicalEntryShape
+    a sh:NodeShape ;
+    sh:targetClass prolex:LexicalEntry ;
+
+    sh:property [
+        sh:path prolex:hasLanguage ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:class prolex:Language ;
+    ] ;
+
+    sh:property [
+        sh:path [
+            sh:alternativePath (
+                ontolex:canonicalForm
+                ontolex:otherForm
+            )
+        ] ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:class ontolex:Form ;
+    ] .

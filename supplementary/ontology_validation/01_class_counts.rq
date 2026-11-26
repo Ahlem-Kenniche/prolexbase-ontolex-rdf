@@ -1,0 +1,3 @@
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT ?class (COUNT(DISTINCT ?x) AS ?count) WHERE { VALUES ?class { prolex:LexicalEntry prolex:Prolexeme prolex:Derivative prolex:Instance prolex:Alias ontolex:Form ontolex:LexicalEntry } ?x a ?class . } GROUP BY ?class ORDER BY ?class

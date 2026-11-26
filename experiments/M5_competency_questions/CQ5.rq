@@ -1,0 +1,9 @@
+# CQ5 — Lexical; Which stored aliases have written forms and alias categories?
+# Observed 20 (LIMIT 20) row(s); 0.6 s GraphDB Workbench
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT DISTINCT ?alias ?nom ?categorie WHERE {
+  ?alias a prolex:Alias ; prolex:hasAliasCategory ?categorie ;
+         ontolex:otherForm ?forme .
+  ?forme ontolex:writtenRep ?nom .
+} ORDER BY ?alias LIMIT 20

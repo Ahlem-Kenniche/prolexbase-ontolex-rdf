@@ -1,0 +1,11 @@
+{
+  "endpoint": "http://localhost:7200/repositories/Prolexbase_IJITCS_TEST",
+  "include_inferred_requested": false,
+  "warmups": 3,
+  "runs": 20,
+  "timeout_seconds": 300,
+  "start_utc": "2026-11-18T15:53:10.384890+00:00",
+  "percentile_method": "linear interpolation rank (n-1)*p; warmups excluded",
+  "timing_scope": "wall-clock HTTP round trip; NOT GraphDB engine-only time",
+  "python_standard_library": true
+}

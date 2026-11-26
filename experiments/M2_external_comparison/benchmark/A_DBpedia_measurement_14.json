@@ -1,0 +1,9 @@
+
+{ "head": { "link": [], "vars": ["language", "label"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "language": { "type": "literal", "value": "ar" }	, "label": { "type": "literal", "xml:lang": "ar", "value": "\u0627\u0644\u0642\u0627\u0647\u0631\u0629" }},
+    { "language": { "type": "literal", "value": "de" }	, "label": { "type": "literal", "xml:lang": "de", "value": "Kairo" }},
+    { "language": { "type": "literal", "value": "en" }	, "label": { "type": "literal", "xml:lang": "en", "value": "Cairo" }},
+    { "language": { "type": "literal", "value": "fr" }	, "label": { "type": "literal", "xml:lang": "fr", "value": "Le Caire" }},
+    { "language": { "type": "literal", "value": "ko" }	, "label": { "type": "literal", "xml:lang": "ko", "value": "\uCE74\uC774\uB85C" }},
+    { "language": { "type": "literal", "value": "pl" }	, "label": { "type": "literal", "xml:lang": "pl", "value": "Kair" }} ] } }

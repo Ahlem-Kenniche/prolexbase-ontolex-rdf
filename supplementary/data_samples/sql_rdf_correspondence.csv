@@ -1,0 +1,15 @@
+record_kind,source_table,source_key,rdf_resource,checked_fields,status
+pivot,pivot,46763,https://prolexbase.univ-oran.dz/ontology#Pivot_46763,pivot ID and type ID,PASS
+prolexeme,prolexeme_arb,20610,https://prolexbase.univ-oran.dz/ontology#LexicalEntry_prolexeme_arb_20610,"source ID, label, pivot, canonical form",PASS
+prolexeme,prolexeme_eng,7702,https://prolexbase.univ-oran.dz/ontology#LexicalEntry_prolexeme_eng_7702,"source ID, label, pivot, canonical form",PASS
+prolexeme,prolexeme_fra,46763,https://prolexbase.univ-oran.dz/ontology#LexicalEntry_prolexeme_fra_46763,"source ID, label, pivot, canonical form",PASS
+canonical derivative,derivative_arb,1480,https://prolexbase.univ-oran.dz/ontology#LexicalEntry_derivative_arb_1480,"source ID, label, pivot, category and canonical form",PASS
+inflected derivative record,derivative_arb,1481,https://prolexbase.univ-oran.dz/ontology#LexicalEntry_derivative_arb_1481,"source ID, label, pivot, category, otherForm and provenance",PASS
+inflected derivative record,derivative_arb,1482,https://prolexbase.univ-oran.dz/ontology#LexicalEntry_derivative_arb_1482,"source ID, label, pivot, category, otherForm and provenance",PASS
+inflected derivative record,derivative_arb,1483,https://prolexbase.univ-oran.dz/ontology#LexicalEntry_derivative_arb_1483,"source ID, label, pivot, category, otherForm and provenance",PASS
+inflected derivative record,derivative_arb,1484,https://prolexbase.univ-oran.dz/ontology#LexicalEntry_derivative_arb_1484,"source ID, label, pivot, category, otherForm and provenance",PASS
+temporal observation,frequency_arb,20610/19,https://prolexbase.univ-oran.dz/ontology#TF_arb_20610_19,"prolexeme ID, source year ID, year and category code",PASS
+temporal observation,frequency_arb,20610/20,https://prolexbase.univ-oran.dz/ontology#TF_arb_20610_20,"prolexeme ID, source year ID, year and category code",PASS
+temporal observation,frequency_arb,20610/21,https://prolexbase.univ-oran.dz/ontology#TF_arb_20610_21,"prolexeme ID, source year ID, year and category code",PASS
+temporal observation,frequency_arb,20610/22,https://prolexbase.univ-oran.dz/ontology#TF_arb_20610_22,"prolexeme ID, source year ID, year and category code",PASS
+temporal observation,frequency_arb,20610/23,https://prolexbase.univ-oran.dz/ontology#TF_arb_20610_23,"prolexeme ID, source year ID, year and category code",PASS

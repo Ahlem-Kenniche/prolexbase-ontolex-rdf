@@ -1,8 +1,0 @@
-PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
-PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
-
-SELECT (COUNT(?form) AS ?numberOfDerivatives)
-WHERE {
-  ?entry ontolex:otherForm ?form .
-  ?form prolex:formType "derivative" .
-}

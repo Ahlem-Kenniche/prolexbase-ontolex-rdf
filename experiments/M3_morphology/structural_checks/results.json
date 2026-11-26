@@ -1,0 +1,19 @@
+{
+  "original_source": "statements_original.trig (original not modified)",
+  "paradigms": 235,
+  "source_derivative_ids": 1175,
+  "reclassified_source_records": 940,
+  "flagged_paradigms": 4,
+  "triples_in_extracted_original_scope": 16450,
+  "removal_triples": 10575,
+  "addition_triples_including_vocabulary": 10596,
+  "projected_scope_triples": 16471,
+  "local_structural_checks": "PASS",
+  "local_structural_violations": [],
+  "owl_domain_entailment_check": "restricted direct-domain checks only; not full OWL 2 DL",
+  "shacl_engine": "not installed; local constraint assertions used (not SHACL validation)",
+  "hermit": "not executed",
+  "graphdb_full": "not executed",
+  "linguistic_review": "4 flagged and all 235 need expert confirmation",
+  "pivot_incoming_edges": "reconstituted from previously verified full TriG audit; all 940 have 1 incoming"
+}

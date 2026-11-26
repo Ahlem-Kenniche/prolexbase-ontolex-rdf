@@ -1,0 +1,37 @@
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+CONSTRUCT {
+  ?entree rdf:type prolex:LexicalEntry .
+  ?entree rdf:type ?categorie .
+  ?entree prolex:hasLanguage ?langue .
+  ?entree ontolex:denotes ?pivotDenotes .
+  ?entree prolex:isLexicalEntryOf ?pivotDirect .
+
+  ?langue rdf:type prolex:Language .
+  ?pivotDenotes rdf:type prolex:Pivot .
+  ?pivotDirect rdf:type prolex:Pivot .
+}
+WHERE {
+  ?entree rdf:type prolex:LexicalEntry ;
+          prolex:hasLanguage ?langue .
+
+  OPTIONAL {
+    VALUES ?categorie {
+      prolex:Prolexeme
+      prolex:Derivative
+      prolex:Instance
+      prolex:Alias
+    }
+    ?entree rdf:type ?categorie .
+  }
+
+  OPTIONAL {
+    ?entree ontolex:denotes ?pivotDenotes .
+  }
+
+  OPTIONAL {
+    ?entree prolex:isLexicalEntryOf ?pivotDirect .
+  }
+}

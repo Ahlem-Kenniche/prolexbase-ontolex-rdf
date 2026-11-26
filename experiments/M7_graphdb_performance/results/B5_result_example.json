@@ -1,0 +1,422 @@
+[
+  {
+    "pivot": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Pivot_1"
+    },
+    "arName": {
+      "xml:lang": "ar",
+      "type": "literal",
+      "value": "غوادلوب"
+    },
+    "frName": {
+      "xml:lang": "fr",
+      "type": "literal",
+      "value": "Guadeloupe"
+    },
+    "enName": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Guadeloupe"
+    }
+  },
+  {
+    "pivot": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Pivot_10128"
+    },
+    "arName": {
+      "xml:lang": "ar",
+      "type": "literal",
+      "value": "فان"
+    },
+    "frName": {
+      "xml:lang": "fr",
+      "type": "literal",
+      "value": "Vannes"
+    },
+    "enName": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Vannes"
+    }
+  },
+  {
+    "pivot": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Pivot_10165"
+    },
+    "arName": {
+      "xml:lang": "ar",
+      "type": "literal",
+      "value": "بورجيز"
+    },
+    "frName": {
+      "xml:lang": "fr",
+      "type": "literal",
+      "value": "Bourges"
+    },
+    "enName": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Bourges"
+    }
+  },
+  {
+    "pivot": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Pivot_10500"
+    },
+    "arName": {
+      "xml:lang": "ar",
+      "type": "literal",
+      "value": "شارتر"
+    },
+    "frName": {
+      "xml:lang": "fr",
+      "type": "literal",
+      "value": "Chartres"
+    },
+    "enName": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Chartres"
+    }
+  },
+  {
+    "pivot": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Pivot_11104"
+    },
+    "arName": {
+      "xml:lang": "ar",
+      "type": "literal",
+      "value": "امبواز"
+    },
+    "frName": {
+      "xml:lang": "fr",
+      "type": "literal",
+      "value": "Amboise"
+    },
+    "enName": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Amboise"
+    }
+  },
+  {
+    "pivot": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Pivot_11367"
+    },
+    "arName": {
+      "xml:lang": "ar",
+      "type": "literal",
+      "value": "تور "
+    },
+    "frName": {
+      "xml:lang": "fr",
+      "type": "literal",
+      "value": "Tours"
+    },
+    "enName": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Tours"
+    }
+  },
+  {
+    "pivot": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Pivot_11625"
+    },
+    "arName": {
+      "xml:lang": "ar",
+      "type": "literal",
+      "value": "أورليان"
+    },
+    "frName": {
+      "xml:lang": "fr",
+      "type": "literal",
+      "value": "Orléans"
+    },
+    "enName": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Orleans"
+    }
+  },
+  {
+    "pivot": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Pivot_11756"
+    },
+    "arName": {
+      "xml:lang": "ar",
+      "type": "literal",
+      "value": "بلوا"
+    },
+    "frName": {
+      "xml:lang": "fr",
+      "type": "literal",
+      "value": "Blois"
+    },
+    "enName": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Blois"
+    }
+  },
+  {
+    "pivot": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Pivot_12"
+    },
+    "arName": {
+      "xml:lang": "ar",
+      "type": "literal",
+      "value": "نور با دو كاليه"
+    },
+    "frName": {
+      "xml:lang": "fr",
+      "type": "literal",
+      "value": "Nord-Pas-de-Calais"
+    },
+    "enName": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Nord-Pas-de-Calais"
+    }
+  },
+  {
+    "pivot": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Pivot_12458"
+    },
+    "arName": {
+      "xml:lang": "ar",
+      "type": "literal",
+      "value": "سيدا"
+    },
+    "frName": {
+      "xml:lang": "fr",
+      "type": "literal",
+      "value": "Sedan"
+    },
+    "enName": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Sedan"
+    }
+  },
+  {
+    "pivot": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Pivot_12941"
+    },
+    "arName": {
+      "xml:lang": "ar",
+      "type": "literal",
+      "value": "تروا"
+    },
+    "frName": {
+      "xml:lang": "fr",
+      "type": "literal",
+      "value": "Troyes"
+    },
+    "enName": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Troyes"
+    }
+  },
+  {
+    "pivot": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Pivot_13"
+    },
+    "arName": {
+      "xml:lang": "ar",
+      "type": "literal",
+      "value": "لورين "
+    },
+    "frName": {
+      "xml:lang": "fr",
+      "type": "literal",
+      "value": "Lorraine"
+    },
+    "enName": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Lorraine"
+    }
+  },
+  {
+    "pivot": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Pivot_13445"
+    },
+    "arName": {
+      "xml:lang": "ar",
+      "type": "literal",
+      "value": "سان ديزييه"
+    },
+    "frName": {
+      "xml:lang": "fr",
+      "type": "literal",
+      "value": "Saint-Dizier"
+    },
+    "enName": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Saint-Dizier"
+    }
+  },
+  {
+    "pivot": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Pivot_13651"
+    },
+    "arName": {
+      "xml:lang": "ar",
+      "type": "literal",
+      "value": "شالون أن شمباني"
+    },
+    "frName": {
+      "xml:lang": "fr",
+      "type": "literal",
+      "value": "Châlons-sur-Marne"
+    },
+    "enName": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Châlons-sur-Marne"
+    }
+  },
+  {
+    "pivot": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Pivot_14013"
+    },
+    "arName": {
+      "xml:lang": "ar",
+      "type": "literal",
+      "value": "رانس"
+    },
+    "frName": {
+      "xml:lang": "fr",
+      "type": "literal",
+      "value": "Reims"
+    },
+    "enName": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Reims"
+    }
+  },
+  {
+    "pivot": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Pivot_14222"
+    },
+    "arName": {
+      "xml:lang": "ar",
+      "type": "literal",
+      "value": "أجاكسيو"
+    },
+    "frName": {
+      "xml:lang": "fr",
+      "type": "literal",
+      "value": "Ajaccio"
+    },
+    "enName": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Ajaccio"
+    }
+  },
+  {
+    "pivot": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Pivot_14241"
+    },
+    "arName": {
+      "xml:lang": "ar",
+      "type": "literal",
+      "value": "بونيفاسيو"
+    },
+    "frName": {
+      "xml:lang": "fr",
+      "type": "literal",
+      "value": "Bonifacio"
+    },
+    "enName": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Bonifacio"
+    }
+  },
+  {
+    "pivot": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Pivot_14361"
+    },
+    "arName": {
+      "xml:lang": "ar",
+      "type": "literal",
+      "value": "باستيا"
+    },
+    "frName": {
+      "xml:lang": "fr",
+      "type": "literal",
+      "value": "Bastia"
+    },
+    "enName": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Bastia"
+    }
+  },
+  {
+    "pivot": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Pivot_14373"
+    },
+    "arName": {
+      "xml:lang": "ar",
+      "type": "literal",
+      "value": "كالفي، اوت-كورس"
+    },
+    "frName": {
+      "xml:lang": "fr",
+      "type": "literal",
+      "value": "Calvi"
+    },
+    "enName": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Calvi"
+    }
+  },
+  {
+    "pivot": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Pivot_14644"
+    },
+    "arName": {
+      "xml:lang": "ar",
+      "type": "literal",
+      "value": "بيزنسون"
+    },
+    "frName": {
+      "xml:lang": "fr",
+      "type": "literal",
+      "value": "Besançon"
+    },
+    "enName": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Besan"
+    }
+  }
+]

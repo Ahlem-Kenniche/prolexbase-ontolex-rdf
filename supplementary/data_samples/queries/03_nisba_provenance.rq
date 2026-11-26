@@ -1,0 +1,9 @@
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT DISTINCT ?sourceRecord ?category ?writtenForm WHERE {
+  ?sourceRecord a prolex:SourceDerivativeRecord ;
+    prolex:sourceLexicalEntry prolex:LexicalEntry_derivative_arb_1480 ;
+    prolex:sourcePivot prolex:Pivot_46763 ;
+    prolex:sourceDerivativeCategoryId ?category ; prolex:sourceForm ?form .
+  ?form ontolex:writtenRep ?writtenForm .
+} ORDER BY ?sourceRecord

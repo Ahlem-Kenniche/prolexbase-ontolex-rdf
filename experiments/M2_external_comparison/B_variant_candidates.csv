@@ -1,0 +1,5 @@
+resource,reference,observed_label,entity,status
+Prolexbase,La Réunion,Réunion,Pivot_2602,candidate same referent
+Prolexbase,Provence-Alpes-Côte d'Azur,Région Provence-Alpes-Côte-d’Azur,Pivot_25,candidate same referent
+Prolexbase,Centre-Val de Loire,Région Centre,Pivot_9,former name; identity requires checking
+DBpedia,Occitanie,Occitanie (région administrative),http://dbpedia.org/resource/Occitania_(administrative_region),candidate same referent

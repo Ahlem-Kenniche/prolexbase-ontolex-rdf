@@ -1,0 +1,40 @@
+{
+  "status": "Scope-specific evidence summary; not a native engine report",
+  "nisba_shacl": {
+    "distinct_triples": 217926,
+    "conforms": true,
+    "evidence": "evidence/nisba_pyshacl.png",
+    "native_report_available": true,
+    "native_reports": [
+      "nisba_shacl/rapport_pyshacl.txt",
+      "nisba_shacl/rapport_pyshacl.ttl"
+    ],
+    "scope_evidence": "Triple count documented by screenshot; native reports record conformance."
+  },
+  "explicit_precheck": {
+    "missing_written_rep": 89843,
+    "missing_language": 0,
+    "missing_form_link": 0,
+    "incomplete_provenance": 0,
+    "provenance_typed_lexical_entry": 0,
+    "incomplete_temporal_observation": 0,
+    "evidence": "evidence/explicit_precheck.png"
+  },
+  "strict_shacl": {
+    "reported_missing_written_rep": 89843,
+    "native_report_available": false
+  },
+  "partitioned_structural_shacl": {
+    "reported_conforms": true,
+    "native_report_available": false
+  },
+  "nisba_hermit": {
+    "reported_precompute_ms": 3938,
+    "reported_named_unsatisfiable_classes": 0,
+    "native_trace_available": false
+  },
+  "lexical_module_hermit": {
+    "source": "lexical_owl_module/hermit_results.json",
+    "scope": "Reduced source-row-level OWL module covering 770,740 records, with five experimental cardinality restrictions. Correspondence of its lexical typing to the evaluated morphology and provenance mapping has not been independently verified."
+  }
+}

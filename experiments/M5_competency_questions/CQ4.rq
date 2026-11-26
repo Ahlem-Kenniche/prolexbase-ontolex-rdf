@@ -1,0 +1,9 @@
+# CQ4 — Lexical; Which canonical written forms of Cairo are recorded across languages?
+# Observed 8 row(s); 0.1 s GraphDB Workbench
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT DISTINCT ?langue ?formeEcrite WHERE {
+  ?entree a prolex:Prolexeme ; ontolex:denotes prolex:Pivot_46763 ;
+          prolex:hasLanguage ?langue ; ontolex:canonicalForm ?forme .
+  ?forme ontolex:writtenRep ?formeEcrite .
+} ORDER BY ?langue

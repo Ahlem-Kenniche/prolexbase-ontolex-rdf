@@ -1,0 +1,78 @@
+{
+  "head" : {
+    "vars" : [ "language", "demonym" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "language" : {
+        "type" : "literal",
+        "value" : "ar"
+      },
+      "demonym" : {
+        "xml:lang" : "ar",
+        "type" : "literal",
+        "value" : "قاهري"
+      }
+    }, {
+      "language" : {
+        "type" : "literal",
+        "value" : "ar"
+      },
+      "demonym" : {
+        "xml:lang" : "ar",
+        "type" : "literal",
+        "value" : "قاهريَّات"
+      }
+    }, {
+      "language" : {
+        "type" : "literal",
+        "value" : "ar"
+      },
+      "demonym" : {
+        "xml:lang" : "ar",
+        "type" : "literal",
+        "value" : "قاهريَّة"
+      }
+    }, {
+      "language" : {
+        "type" : "literal",
+        "value" : "ar"
+      },
+      "demonym" : {
+        "xml:lang" : "ar",
+        "type" : "literal",
+        "value" : "قاهريُّون"
+      }
+    }, {
+      "language" : {
+        "type" : "literal",
+        "value" : "en"
+      },
+      "demonym" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cairene"
+      }
+    }, {
+      "language" : {
+        "type" : "literal",
+        "value" : "eo"
+      },
+      "demonym" : {
+        "xml:lang" : "eo",
+        "type" : "literal",
+        "value" : "Kairano"
+      }
+    }, {
+      "language" : {
+        "type" : "literal",
+        "value" : "fr"
+      },
+      "demonym" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Cairote"
+      }
+    } ]
+  }
+}

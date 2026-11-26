@@ -1,0 +1,46 @@
+[
+  {
+    "category": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#DerivativeCategory_23"
+    },
+    "n": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "15749"
+    }
+  },
+  {
+    "category": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#DerivativeCategory_24"
+    },
+    "n": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "235"
+    }
+  },
+  {
+    "category": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#DerivativeCategory_25"
+    },
+    "n": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "470"
+    }
+  },
+  {
+    "category": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#DerivativeCategory_26"
+    },
+    "n": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "235"
+    }
+  }
+]

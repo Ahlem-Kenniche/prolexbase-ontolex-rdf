@@ -1,0 +1,12 @@
+{
+  "archive_integrity": "PASS",
+  "graph_closing_braces": 1,
+  "lines": 22485485,
+  "expected_new_triples": 10596,
+  "unique_new_nt_lines": 10596,
+  "new_nt_lines_found": 10596,
+  "missing_new_nt_lines": 0,
+  "full_graph_parsed": false,
+  "shacl_engine_executed": false,
+  "hermit_executed": false
+}

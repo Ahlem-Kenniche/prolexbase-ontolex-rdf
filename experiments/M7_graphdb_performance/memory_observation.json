@@ -1,0 +1,11 @@
+{
+  "max_heap_GB": 3.91,
+  "committed_heap_GB_approx": 1.05,
+  "used_heap_GB_approx": [
+    0.35,
+    0.4
+  ],
+  "off_heap_MB_approx": 215,
+  "scope": "idle observation, not peak during loading",
+  "evidence": "evidence/memory.png"
+}

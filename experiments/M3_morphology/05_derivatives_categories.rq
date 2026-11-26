@@ -1,0 +1,6 @@
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT ?category (COUNT(DISTINCT ?entry) AS ?n) WHERE {
+ ?entry a prolex:Derivative ; prolex:hasLanguage prolex:Language_arb ; prolex:hasDerivativeCategory ?category .
+} GROUP BY ?category ORDER BY ?category

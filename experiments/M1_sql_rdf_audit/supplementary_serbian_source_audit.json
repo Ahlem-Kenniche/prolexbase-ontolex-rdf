@@ -1,0 +1,9 @@
+{
+  "source": "AUDIT_SERBE_3229_DIVERGENCES_SQL.csv",
+  "scope": "SQL source audit; no new RDF reconciliation of these rows",
+  "rows": 3229,
+  "distinct_instance_ids": 3229,
+  "with_derivative": 3139,
+  "without_derivative": 90,
+  "raw_data_policy": "source records withheld pending redistribution permission"
+}

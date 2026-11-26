@@ -1,0 +1,148 @@
+{
+  "head" : {
+    "vars" : [
+      "entry",
+      "language",
+      "written"
+    ]
+  },
+  "results" : {
+    "bindings" : [
+      {
+        "entry" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#LexicalEntry_derivative_arb_1480"
+        },
+        "language" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Language_arb"
+        },
+        "written" : {
+          "xml:lang" : "ar",
+          "type" : "literal",
+          "value" : "قاهري"
+        }
+      },
+      {
+        "entry" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#LexicalEntry_derivative_arb_1480"
+        },
+        "language" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Language_arb"
+        },
+        "written" : {
+          "xml:lang" : "ar",
+          "type" : "literal",
+          "value" : "قاهريات"
+        }
+      },
+      {
+        "entry" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#LexicalEntry_derivative_arb_1480"
+        },
+        "language" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Language_arb"
+        },
+        "written" : {
+          "xml:lang" : "ar",
+          "type" : "literal",
+          "value" : "قاهرية"
+        }
+      },
+      {
+        "entry" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#LexicalEntry_derivative_arb_1480"
+        },
+        "language" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Language_arb"
+        },
+        "written" : {
+          "xml:lang" : "ar",
+          "type" : "literal",
+          "value" : "قاهريون"
+        }
+      },
+      {
+        "entry" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#LexicalEntry_derivative_arb_1480"
+        },
+        "language" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Language_arb"
+        },
+        "written" : {
+          "xml:lang" : "ar",
+          "type" : "literal",
+          "value" : "قاهريين"
+        }
+      },
+      {
+        "entry" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#LexicalEntry_derivative_fra_19823"
+        },
+        "language" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Language_fra"
+        },
+        "written" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Cairote"
+        }
+      },
+      {
+        "entry" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#LexicalEntry_derivative_fra_19824"
+        },
+        "language" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Language_fra"
+        },
+        "written" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "cairote"
+        }
+      },
+      {
+        "entry" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#LexicalEntry_derivative_pol_1398"
+        },
+        "language" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Language_pol"
+        },
+        "written" : {
+          "xml:lang" : "pl",
+          "type" : "literal",
+          "value" : "kairski"
+        }
+      },
+      {
+        "entry" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#LexicalEntry_derivative_srp_151"
+        },
+        "language" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Language_srp"
+        },
+        "written" : {
+          "xml:lang" : "sr",
+          "type" : "literal",
+          "value" : "каирски"
+        }
+      }
+    ]
+  }
+}

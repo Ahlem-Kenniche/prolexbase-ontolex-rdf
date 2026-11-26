@@ -1,0 +1,7 @@
+# CQ1 — Conceptual; Which semantic type is assigned to a pivot?
+# Observed 20 (LIMIT 20) row(s); 0.1 s GraphDB Workbench
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+SELECT DISTINCT ?pivot ?type ?libelle WHERE {
+  ?pivot a prolex:Pivot ; prolex:hasType ?type .
+  OPTIONAL { ?type prolex:typeLabel ?libelle . FILTER(LANG(?libelle) = "fr") }
+} LIMIT 20

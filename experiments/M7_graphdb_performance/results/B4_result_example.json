@@ -1,0 +1,90 @@
+[
+  {
+    "lang": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Language_arb"
+    },
+    "written": {
+      "xml:lang": "ar",
+      "type": "literal",
+      "value": "القاهرة"
+    }
+  },
+  {
+    "lang": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Language_arz"
+    },
+    "written": {
+      "xml:lang": "arz",
+      "type": "literal",
+      "value": "القاهره"
+    }
+  },
+  {
+    "lang": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Language_deu"
+    },
+    "written": {
+      "xml:lang": "de",
+      "type": "literal",
+      "value": "Kairo"
+    }
+  },
+  {
+    "lang": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Language_eng"
+    },
+    "written": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Cairo"
+    }
+  },
+  {
+    "lang": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Language_fra"
+    },
+    "written": {
+      "xml:lang": "fr",
+      "type": "literal",
+      "value": "Le Caire"
+    }
+  },
+  {
+    "lang": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Language_kor"
+    },
+    "written": {
+      "xml:lang": "ko",
+      "type": "literal",
+      "value": "카이로"
+    }
+  },
+  {
+    "lang": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Language_pol"
+    },
+    "written": {
+      "xml:lang": "pl",
+      "type": "literal",
+      "value": "Kair"
+    }
+  },
+  {
+    "lang": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#Language_srp"
+    },
+    "written": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Каиро"
+    }
+  }
+]

@@ -1,0 +1,7 @@
+database:
+  host: localhost
+  user: YOUR_READ_ONLY_USER
+  password: YOUR_LOCAL_PASSWORD
+  name: YOUR_AUTHORIZED_DATABASE
+output:
+  rdf_file: rdf/prolexbase-full.ttl

@@ -1,0 +1,7 @@
+# CQ3 — Conceptual; Which pivot pairs are related by explicit synonymy?
+# Observed 20 (LIMIT 20) row(s); 0.2 s GraphDB Workbench
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+SELECT DISTINCT ?pivot1 ?pivot2 WHERE {
+  ?pivot1 a prolex:Pivot ; prolex:hasSynonym ?pivot2 .
+  ?pivot2 a prolex:Pivot .
+} ORDER BY ?pivot1 ?pivot2 LIMIT 20

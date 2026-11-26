@@ -1,0 +1,35 @@
+{
+  "sql_source_member": "prolexkhadraoui.sql",
+  "source_export_header_date": "2026-09-14",
+  "manuscript_reported_audit_snapshot_date": "2026-09-30",
+  "sql_sha256": "d288b2227b38f072b934f2539ed79008832e84e69fee12cf8409968174e2df27",
+  "row_counts_from_dump_insert_tuples": {
+    "prolexeme": 229944,
+    "derivative": 42401,
+    "instance": 481748,
+    "alias": 16645,
+    "frequency": 270314,
+    "idiom": 1,
+    "terminology": 1,
+    "pivot": 73863
+  },
+  "selected_rows_per_table": {
+    "pivot": 1,
+    "type": 1,
+    "prolexeme_arb": 1,
+    "prolexeme_eng": 1,
+    "prolexeme_fra": 1,
+    "derivative_arb": 5,
+    "derivative_category": 4,
+    "frequency_arb": 5,
+    "frequency": 1,
+    "year_frequency": 5
+  },
+  "selected_rows": 25,
+  "checked_main_records": 14,
+  "selected_lookup_labels": "PASS",
+  "sql_sample_local_tuple_parse_and_joins": "PASS (SQLite in-memory, selected tuples only; MySQL DDL not executed)",
+  "rdf_sample_correspondence": "PASS",
+  "full_snapshot_identity_verified": false,
+  "full_graph_reconciliation_performed": false
+}

@@ -1,0 +1,2 @@
+# Generation tools
+The supplied source tools implement original generation and reconstruction of instance and temporal layers. They are provided for inspection and reuse with an authorized local SQL source and RDF input. The full end-to-end generation sequence has not been rerun or verified to reproduce the manuscript graph. The morphology migration audit in M3 documents 10,575 removals and 10,596 additions; the complete data-bearing patches are not distributed here. Configure local database access and paths before execution.

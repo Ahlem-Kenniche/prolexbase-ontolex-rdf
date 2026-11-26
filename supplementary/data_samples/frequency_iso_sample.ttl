@@ -1,0 +1,85 @@
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix prolex: <https://prolexbase.univ-oran.dz/ontology#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+prolex:Form_prolexeme_arb_20610 a ontolex:Form ;
+    ontolex:writtenRep "القاهرة"@ar ;
+    prolex:formType "prolexeme" .
+
+prolex:Script_4 a prolex:Script ;
+    prolex:scriptName "Arabic"@en,
+        "arabe"@fr .
+
+prolex:TF_arb_20610_19 a prolex:TemporalFrequency ;
+    prolex:hasFrequencyCategory prolex:FrequencyCategory_1 ;
+    prolex:hasLanguage prolex:Language_arb ;
+    prolex:observedProlexeme prolex:LexicalEntry_prolexeme_arb_20610 ;
+    prolex:sourceFrequencyCode 1 ;
+    prolex:sourceYearFrequencyId 19 ;
+    prolex:yearValue 2019 .
+
+prolex:TF_arb_20610_20 a prolex:TemporalFrequency ;
+    prolex:hasFrequencyCategory prolex:FrequencyCategory_1 ;
+    prolex:hasLanguage prolex:Language_arb ;
+    prolex:observedProlexeme prolex:LexicalEntry_prolexeme_arb_20610 ;
+    prolex:sourceFrequencyCode 1 ;
+    prolex:sourceYearFrequencyId 20 ;
+    prolex:yearValue 2020 .
+
+prolex:TF_arb_20610_21 a prolex:TemporalFrequency ;
+    prolex:hasFrequencyCategory prolex:FrequencyCategory_1 ;
+    prolex:hasLanguage prolex:Language_arb ;
+    prolex:observedProlexeme prolex:LexicalEntry_prolexeme_arb_20610 ;
+    prolex:sourceFrequencyCode 1 ;
+    prolex:sourceYearFrequencyId 21 ;
+    prolex:yearValue 2021 .
+
+prolex:TF_arb_20610_22 a prolex:TemporalFrequency ;
+    prolex:hasFrequencyCategory prolex:FrequencyCategory_1 ;
+    prolex:hasLanguage prolex:Language_arb ;
+    prolex:observedProlexeme prolex:LexicalEntry_prolexeme_arb_20610 ;
+    prolex:sourceFrequencyCode 1 ;
+    prolex:sourceYearFrequencyId 22 ;
+    prolex:yearValue 2022 .
+
+prolex:TF_arb_20610_23 a prolex:TemporalFrequency ;
+    prolex:hasFrequencyCategory prolex:FrequencyCategory_1 ;
+    prolex:hasLanguage prolex:Language_arb ;
+    prolex:observedProlexeme prolex:LexicalEntry_prolexeme_arb_20610 ;
+    prolex:sourceFrequencyCode 1 ;
+    prolex:sourceYearFrequencyId 23 ;
+    prolex:yearValue 2023 .
+
+prolex:Type_23 a prolex:Type ;
+    prolex:typeLabel "city"@en,
+        "Ville"@fr .
+
+prolex:Pivot_46763 a prolex:Pivot ;
+    rdfs:label "Pivot_46763" ;
+    ontolex:isDenotedBy prolex:LexicalEntry_prolexeme_arb_20610 ;
+    prolex:hasLexicalEntry prolex:LexicalEntry_prolexeme_arb_20610 ;
+    prolex:hasType prolex:Type_23 .
+
+prolex:FrequencyCategory_1 a prolex:FrequencyCategory ;
+    rdfs:label "commonlyUsed"@en,
+        "Fréquent"@fr .
+
+prolex:Language_arb a prolex:Language ;
+    prolex:hasScript prolex:Script_4 ;
+    prolex:languageISO "arb" ;
+    prolex:languageName "Arabic"@en .
+
+prolex:LexicalEntry_prolexeme_arb_20610 a prolex:LexicalEntry,
+        prolex:Prolexeme ;
+    ontolex:canonicalForm prolex:Form_prolexeme_arb_20610 ;
+    ontolex:denotes prolex:Pivot_46763 ;
+    prolex:hasLanguage prolex:Language_arb ;
+    prolex:hasTemporalFrequency prolex:TF_arb_20610_19,
+        prolex:TF_arb_20610_20,
+        prolex:TF_arb_20610_21,
+        prolex:TF_arb_20610_22,
+        prolex:TF_arb_20610_23 ;
+    prolex:isLexicalEntryOf prolex:Pivot_46763 ;
+    prolex:lexicalType "prolexeme" .
+

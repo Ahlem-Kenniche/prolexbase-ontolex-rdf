@@ -1,0 +1,7 @@
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT ?entry (COUNT(DISTINCT ?canonical) AS ?canonicalN) (COUNT(DISTINCT ?other) AS ?otherN) WHERE {
+ ?entry a prolex:Derivative ; prolex:hasLanguage prolex:Language_arb ; ontolex:canonicalForm ?canonical .
+ OPTIONAL { ?entry ontolex:otherForm ?other }
+} GROUP BY ?entry HAVING (COUNT(DISTINCT ?canonical) != 1 || COUNT(DISTINCT ?other) != 4)

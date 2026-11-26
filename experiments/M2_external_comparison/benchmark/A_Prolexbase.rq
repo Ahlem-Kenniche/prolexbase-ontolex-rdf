@@ -1,0 +1,1 @@
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#> PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#> SELECT DISTINCT ?language ?written WHERE { ?entry a prolex:Prolexeme ; ontolex:denotes prolex:Pivot_46763 ; prolex:hasLanguage ?language ; ontolex:canonicalForm ?form . ?form ontolex:writtenRep ?written . } ORDER BY ?language

@@ -1,0 +1,6 @@
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT ?entry ?canonical ?other WHERE {
+  VALUES ?entry { prolex:LexicalEntry_derivative_arb_11 }
+  ?entry ontolex:canonicalForm ?canonical ; ontolex:otherForm ?other .
+}

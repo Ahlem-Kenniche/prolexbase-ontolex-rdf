@@ -1,0 +1,6 @@
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT ?predicate (COUNT(*) AS ?n) WHERE {
+    VALUES ?predicate { prolex:accessibleVia prolex:hasMeronym prolex:hasSynonym }
+    ?source ?predicate ?target .
+ } GROUP BY ?predicate ORDER BY ?predicate

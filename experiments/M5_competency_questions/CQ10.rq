@@ -1,0 +1,15 @@
+# CQ10 — Cross-lingual; Which pivots have simultaneous Arabic, French and English canonical forms?
+# Observed 20 (LIMIT 20) row(s); 1.9 s GraphDB Workbench
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT DISTINCT ?pivot ?nomArabe ?nomFrancais ?nomAnglais WHERE {
+  ?arabe a prolex:Prolexeme ; ontolex:denotes ?pivot ;
+         prolex:hasLanguage prolex:Language_arb ;
+         ontolex:canonicalForm/ontolex:writtenRep ?nomArabe .
+  ?francais a prolex:Prolexeme ; ontolex:denotes ?pivot ;
+            prolex:hasLanguage prolex:Language_fra ;
+            ontolex:canonicalForm/ontolex:writtenRep ?nomFrancais .
+  ?anglais a prolex:Prolexeme ; ontolex:denotes ?pivot ;
+           prolex:hasLanguage prolex:Language_eng ;
+           ontolex:canonicalForm/ontolex:writtenRep ?nomAnglais .
+} ORDER BY ?pivot LIMIT 20

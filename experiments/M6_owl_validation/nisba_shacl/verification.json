@@ -1,0 +1,26 @@
+{
+  "source": "projection_235.ttl derived from the TriG export",
+  "scope": "235 paradigms (isolated graph only)",
+  "status": "PASS",
+  "stats": {
+    "paradigms": 235,
+    "source_records": 940,
+    "forms": 1175,
+    "canonical": 235,
+    "other": 940,
+    "duplicate_form_links": 0,
+    "missing_source_metadata": 0,
+    "retyped_lexical_entries": 0,
+    "unexpected_pivot_incoming": 0
+  },
+  "violations": [],
+  "notes": [
+    "Independent RDFLib rule-based checks performed, not a SHACL engine run",
+    "pySHACL unavailable in this environment",
+    "HermiT not run",
+    "Full GraphDB repository not validated",
+    "Source record link target typed prolex:LexicalEntry in the graph? checked separately below"
+  ],
+  "missing_explicit_main_lexical_types": 0,
+  "limitations": "The projected graph is not the full ontology; OWL / SHACL results require execution with deployed axioms."
+}

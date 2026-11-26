@@ -1,0 +1,25 @@
+# Run each query separately against GraphDB with inference excluded.
+# COUNT 770740 lexical entries
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+SELECT (COUNT(DISTINCT ?e) AS ?total) WHERE { ?e a prolex:LexicalEntry . }
+
+# Missing explicit language (expected 0)
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+SELECT (COUNT(DISTINCT ?e) AS ?missing) WHERE {
+  ?e a prolex:LexicalEntry . FILTER NOT EXISTS { ?e prolex:hasLanguage ?lang }
+}
+
+# Multiple explicit distinct languages (expected 0)
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+SELECT (COUNT(*) AS ?multiple) WHERE {
+  { SELECT ?e WHERE { ?e a prolex:LexicalEntry ; prolex:hasLanguage ?lang }
+    GROUP BY ?e HAVING(COUNT(DISTINCT ?lang) > 1) }
+}
+
+# Missing direct pivot links among Prolexeme (observed 13434, nld)
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT ?lang (COUNT(DISTINCT ?e) AS ?missing) WHERE {
+  ?e a prolex:Prolexeme ; prolex:hasLanguage ?lang .
+  FILTER NOT EXISTS { ?e ontolex:denotes ?pivot }
+} GROUP BY ?lang ORDER BY DESC(?missing)

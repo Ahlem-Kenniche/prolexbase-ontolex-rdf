@@ -1,0 +1,107 @@
+# CQ1 — Conceptual; Which semantic type is assigned to a pivot?
+# Observed 20 (LIMIT 20) row(s); 0.1 s GraphDB Workbench
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+SELECT DISTINCT ?pivot ?type ?libelle WHERE {
+  ?pivot a prolex:Pivot ; prolex:hasType ?type .
+  OPTIONAL { ?type prolex:typeLabel ?libelle . FILTER(LANG(?libelle) = "fr") }
+} LIMIT 20
+
+# CQ2 — Conceptual; Is Brittany explicitly recorded as a meronym of France?
+# Observed 1 row(s); 0.1 s GraphDB Workbench
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+SELECT DISTINCT ?partie ?type ?nomType WHERE {
+  prolex:Pivot_27 prolex:hasMeronym ?partie .
+  ?partie prolex:hasType ?type .
+  OPTIONAL { ?type prolex:typeLabel ?nomType . FILTER(LANG(?nomType) = "fr") }
+  FILTER(?partie = prolex:Pivot_17)
+}
+
+# CQ3 — Conceptual; Which pivot pairs are related by explicit synonymy?
+# Observed 20 (LIMIT 20) row(s); 0.2 s GraphDB Workbench
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+SELECT DISTINCT ?pivot1 ?pivot2 WHERE {
+  ?pivot1 a prolex:Pivot ; prolex:hasSynonym ?pivot2 .
+  ?pivot2 a prolex:Pivot .
+} ORDER BY ?pivot1 ?pivot2 LIMIT 20
+
+# CQ4 — Lexical; Which canonical written forms of Cairo are recorded across languages?
+# Observed 8 row(s); 0.1 s GraphDB Workbench
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT DISTINCT ?langue ?formeEcrite WHERE {
+  ?entree a prolex:Prolexeme ; ontolex:denotes prolex:Pivot_46763 ;
+          prolex:hasLanguage ?langue ; ontolex:canonicalForm ?forme .
+  ?forme ontolex:writtenRep ?formeEcrite .
+} ORDER BY ?langue
+
+# CQ5 — Lexical; Which stored aliases have written forms and alias categories?
+# Observed 20 (LIMIT 20) row(s); 0.6 s GraphDB Workbench
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT DISTINCT ?alias ?nom ?categorie WHERE {
+  ?alias a prolex:Alias ; prolex:hasAliasCategory ?categorie ;
+         ontolex:otherForm ?forme .
+  ?forme ontolex:writtenRep ?nom .
+} ORDER BY ?alias LIMIT 20
+
+# CQ6 — Morphological; Which Arabic Cairo derivatives and categories are stored?
+# Observed 5 row(s); 0.3 s GraphDB Workbench (2026-11-24)
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT DISTINCT ?entry ?written ?category WHERE {
+ ?entry a prolex:Derivative ; prolex:isLexicalEntryOf prolex:Pivot_46763 ; prolex:hasLanguage prolex:Language_arb .
+ { ?entry ontolex:canonicalForm ?form ; prolex:hasDerivativeCategory ?category . }
+ UNION { ?entry ontolex:otherForm ?form . ?record a prolex:SourceDerivativeRecord ; prolex:sourceForm ?form ; prolex:sourceLexicalEntry ?entry ; prolex:sourceDerivativeCategoryId ?categoryId .
+ BIND(IRI(CONCAT(STR(prolex:), "DerivativeCategory_", STR(?categoryId))) AS ?category) }
+ ?form ontolex:writtenRep ?written .
+} ORDER BY ?category ?written
+
+# CQ7 — Morphological; Which Arabic instances expose explicit morphological annotations?
+# Observed 20 (LIMIT 20) row(s); 1.8 s GraphDB Workbench
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT DISTINCT ?instance ?formeEcrite ?morphologie WHERE {
+  ?instance a prolex:Instance ; prolex:hasLanguage prolex:Language_arb ;
+            prolex:hasMorphology ?morphologie ; ontolex:otherForm ?forme .
+  ?forme ontolex:writtenRep ?formeEcrite .
+} ORDER BY ?instance LIMIT 20
+
+# CQ8 — Morphological; Which source prolexemes underlie Arabic instances?
+# Observed 20 (LIMIT 20) row(s); 1.6 s GraphDB Workbench
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT DISTINCT ?instance ?formeEcrite ?prolexemeSource WHERE {
+  ?instance a prolex:Instance ; prolex:hasLanguage prolex:Language_arb ;
+            prolex:sourceProlexeme ?prolexemeSource ; ontolex:otherForm ?forme .
+  ?forme ontolex:writtenRep ?formeEcrite .
+} ORDER BY ?instance LIMIT 20
+
+# CQ9 — Cross-lingual; Which Arabic and French canonical forms denote the same pivot?
+# Observed 20 (LIMIT 20) row(s); 1.6 s GraphDB Workbench
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT DISTINCT ?pivot ?nomArabe ?nomFrancais WHERE {
+  ?arabe a prolex:Prolexeme ; ontolex:denotes ?pivot ;
+         prolex:hasLanguage prolex:Language_arb ;
+         ontolex:canonicalForm/ontolex:writtenRep ?nomArabe .
+  ?francais a prolex:Prolexeme ; ontolex:denotes ?pivot ;
+            prolex:hasLanguage prolex:Language_fra ;
+            ontolex:canonicalForm/ontolex:writtenRep ?nomFrancais .
+} ORDER BY ?pivot LIMIT 20
+
+# CQ10 — Cross-lingual; Which pivots have simultaneous Arabic, French and English canonical forms?
+# Observed 20 (LIMIT 20) row(s); 1.9 s GraphDB Workbench
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT DISTINCT ?pivot ?nomArabe ?nomFrancais ?nomAnglais WHERE {
+  ?arabe a prolex:Prolexeme ; ontolex:denotes ?pivot ;
+         prolex:hasLanguage prolex:Language_arb ;
+         ontolex:canonicalForm/ontolex:writtenRep ?nomArabe .
+  ?francais a prolex:Prolexeme ; ontolex:denotes ?pivot ;
+            prolex:hasLanguage prolex:Language_fra ;
+            ontolex:canonicalForm/ontolex:writtenRep ?nomFrancais .
+  ?anglais a prolex:Prolexeme ; ontolex:denotes ?pivot ;
+           prolex:hasLanguage prolex:Language_eng ;
+           ontolex:canonicalForm/ontolex:writtenRep ?nomAnglais .
+} ORDER BY ?pivot LIMIT 20
+

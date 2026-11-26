@@ -1,0 +1,220 @@
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prolex: <https://prolexbase.univ-oran.dz/ontology#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+prolex:Alias a owl:Class .
+
+prolex:FrequencyCategory a owl:Class .
+
+prolex:Idiom a owl:Class .
+
+prolex:Instance a owl:Class .
+
+prolex:Prolexeme a owl:Class ;
+    rdfs:subClassOf ontolex:LexicalEntry .
+
+prolex:Terminology a owl:Class .
+
+prolex:accessibleVia a owl:ObjectProperty ;
+    rdfs:domain prolex:Pivot ;
+    rdfs:range prolex:Pivot .
+
+prolex:categoryCode a owl:DatatypeProperty ;
+    rdfs:domain prolex:DerivativeCategory ;
+    rdfs:range xsd:integer .
+
+prolex:collocationLabel a owl:DatatypeProperty ;
+    rdfs:domain prolex:Collocation ;
+    rdfs:range xsd:string .
+
+prolex:frequencyValue a owl:DatatypeProperty ;
+    rdfs:domain prolex:TemporalFrequency ;
+    rdfs:range xsd:float .
+
+prolex:genderValue a owl:DatatypeProperty ;
+    rdfs:domain prolex:Morphology ;
+    rdfs:range xsd:string .
+
+prolex:hasAliasCategory a owl:ObjectProperty ;
+    rdfs:domain prolex:LexicalEntry ;
+    rdfs:range prolex:AliasCategory .
+
+prolex:hasCollocation a owl:ObjectProperty ;
+    rdfs:domain prolex:Pivot ;
+    rdfs:range prolex:Collocation .
+
+prolex:hasDerivativeCategory a owl:ObjectProperty ;
+    rdfs:domain prolex:Derivative ;
+    rdfs:range prolex:DerivativeCategory .
+
+prolex:hasDialect a owl:ObjectProperty .
+
+prolex:hasFrequencyCategory a owl:ObjectProperty .
+
+prolex:hasLanguage a owl:ObjectProperty ;
+    rdfs:domain prolex:LexicalEntry ;
+    rdfs:range prolex:Language .
+
+prolex:hasLexicalEntry a owl:ObjectProperty ;
+    rdfs:domain prolex:Pivot ;
+    rdfs:range prolex:LexicalEntry .
+
+prolex:hasMeronym a owl:ObjectProperty ;
+    rdfs:domain prolex:Pivot ;
+    rdfs:range prolex:Pivot .
+
+prolex:hasMorphology a owl:ObjectProperty ;
+    rdfs:domain prolex:LexicalEntry ;
+    rdfs:range prolex:Morphology .
+
+prolex:hasMorphologyConstraint a owl:ObjectProperty ;
+    rdfs:domain prolex:AccessibilityContext ;
+    rdfs:range prolex:Morphology .
+
+prolex:hasScript a owl:ObjectProperty ;
+    rdfs:domain prolex:Language ;
+    rdfs:range prolex:Script .
+
+prolex:hasSynonym a owl:ObjectProperty ;
+    rdfs:domain prolex:Pivot ;
+    rdfs:range prolex:Pivot .
+
+prolex:hasTemporalFrequency a owl:ObjectProperty ;
+    rdfs:domain prolex:LexicalEntry ;
+    rdfs:range prolex:TemporalFrequency .
+
+prolex:hasType a owl:ObjectProperty ;
+    rdfs:domain prolex:Pivot ;
+    rdfs:range prolex:Type .
+
+prolex:isDialectOf a owl:ObjectProperty ;
+    rdfs:domain prolex:Dialect ;
+    rdfs:range prolex:Language .
+
+prolex:isLexicalEntryOf a owl:ObjectProperty ;
+    rdfs:domain prolex:LexicalEntry ;
+    rdfs:range prolex:Pivot .
+
+prolex:isPartOf a owl:ObjectProperty ;
+    rdfs:domain prolex:Pivot ;
+    rdfs:range prolex:Pivot .
+
+prolex:languageISO a owl:DatatypeProperty ;
+    rdfs:domain prolex:Language ;
+    rdfs:range xsd:string .
+
+prolex:languageName a owl:DatatypeProperty ;
+    rdfs:domain prolex:Language ;
+    rdfs:range xsd:string .
+
+prolex:lexicalLabel a owl:DatatypeProperty ;
+    rdfs:domain prolex:LexicalEntry ;
+    rdfs:range xsd:string .
+
+prolex:lexicalType a owl:DatatypeProperty ;
+    rdfs:domain prolex:LexicalEntry ;
+    rdfs:range xsd:string .
+
+prolex:numberValue a owl:DatatypeProperty ;
+    rdfs:domain prolex:Morphology ;
+    rdfs:range xsd:string .
+
+prolex:observedProlexeme a owl:ObjectProperty .
+
+prolex:personValue a owl:DatatypeProperty ;
+    rdfs:domain prolex:Morphology ;
+    rdfs:range xsd:string .
+
+prolex:restrictionValue a owl:DatatypeProperty ;
+    rdfs:domain prolex:AccessibilityContext ;
+    rdfs:range xsd:string .
+
+prolex:scriptName a owl:DatatypeProperty ;
+    rdfs:domain prolex:Script ;
+    rdfs:range xsd:string .
+
+prolex:sourceAlias a owl:ObjectProperty .
+
+prolex:sourceDerivative a owl:ObjectProperty .
+
+prolex:sourceDerivativeCategory a owl:ObjectProperty ;
+    rdfs:domain prolex:SourceDerivativeRecord .
+
+prolex:sourceDerivativeCategoryId a owl:DatatypeProperty ;
+    rdfs:range xsd:integer .
+
+prolex:sourceForm a owl:ObjectProperty ;
+    rdfs:domain prolex:SourceDerivativeRecord ;
+    rdfs:range ontolex:Form .
+
+prolex:sourceFrequencyCode a owl:DatatypeProperty .
+
+prolex:sourceLanguage a owl:ObjectProperty ;
+    rdfs:domain prolex:SourceDerivativeRecord ;
+    rdfs:range prolex:Language .
+
+prolex:sourceLexicalEntry a owl:ObjectProperty ;
+    rdfs:domain prolex:SourceDerivativeRecord ;
+    rdfs:range prolex:LexicalEntry .
+
+prolex:sourceLexicalLabel a owl:DatatypeProperty ;
+    rdfs:domain prolex:SourceDerivativeRecord .
+
+prolex:sourceLexicalType a owl:DatatypeProperty ;
+    rdfs:domain prolex:SourceDerivativeRecord .
+
+prolex:sourcePartOfSpeech a owl:ObjectProperty .
+
+prolex:sourcePivot a owl:ObjectProperty ;
+    rdfs:domain prolex:SourceDerivativeRecord ;
+    rdfs:range prolex:Pivot .
+
+prolex:sourceProlexeme a owl:ObjectProperty .
+
+prolex:sourceYearFrequencyId a owl:DatatypeProperty .
+
+prolex:tamValue a owl:DatatypeProperty ;
+    rdfs:domain prolex:Morphology ;
+    rdfs:range xsd:string .
+
+prolex:typeLabel a owl:DatatypeProperty ;
+    rdfs:domain prolex:Type ;
+    rdfs:range xsd:string .
+
+prolex:yearValue a owl:DatatypeProperty ;
+    rdfs:domain prolex:TemporalFrequency ;
+    rdfs:range xsd:integer .
+
+prolex:AliasCategory a owl:Class .
+
+prolex:Derivative a owl:Class .
+
+prolex:Dialect a owl:Class .
+
+prolex:AccessibilityContext a owl:Class .
+
+prolex:Collocation a owl:Class .
+
+prolex:DerivativeCategory a owl:Class ;
+    rdfs:label "Catégorie morphologique de dérivé"@fr .
+
+prolex:Script a owl:Class .
+
+prolex:Type a owl:Class .
+
+prolex:TemporalFrequency a owl:Class .
+
+prolex:Language a owl:Class .
+
+prolex:Morphology a owl:Class .
+
+prolex:SourceDerivativeRecord a owl:Class .
+
+prolex:LexicalEntry a owl:Class .
+
+prolex:Pivot a owl:Class ;
+    rdfs:subClassOf skos:Concept .
+

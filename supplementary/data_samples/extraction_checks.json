@@ -1,0 +1,33 @@
+{
+  "source_member": "statements (2).trig",
+  "source_bytes": 944490307,
+  "source_sha256": "3067d8b9a1f1e1effec7e31fc680a7378b0d9e7b8dd73fc7bc78ece0ff493ecf",
+  "triples_per_file": {
+    "prolexbase_ontology.ttl": 145,
+    "cairo_rdf_sample.ttl": 60,
+    "arabic_nisba_sample.ttl": 107,
+    "frequency_iso_sample.ttl": 68,
+    "cairo_combined_sample.ttl": 185
+  },
+  "vocabulary_declarations": {
+    "Class": 20,
+    "ObjectProperty": 28,
+    "DatatypeProperty": 20,
+    "AnnotationProperty": 0
+  },
+  "manuscript_example_triples_confirmed": 27,
+  "nisba_canonical_forms": 1,
+  "nisba_inflected_forms": 4,
+  "nisba_provenance_records": 4,
+  "frequency_observations": 5,
+  "sample_syntax": "PASS",
+  "sample_triples_subset_of_export": "PASS",
+  "full_graph_parse_performed": false,
+  "full_sql_rdf_comparison_performed": false,
+  "sample_query_result_counts": {
+    "01_canonical_forms.rq": 3,
+    "02_nisba_forms.rq": 5,
+    "03_nisba_provenance.rq": 4,
+    "04_frequency_iso.rq": 5
+  }
+}

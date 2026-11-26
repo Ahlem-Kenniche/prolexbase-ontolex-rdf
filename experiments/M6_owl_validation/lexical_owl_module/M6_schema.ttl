@@ -1,0 +1,59 @@
+@prefix prolex: <https://prolexbase.univ-oran.dz/ontology#> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://prolexbase.univ-oran.dz/validation/m6-full-cardinality-schema>
+    a owl:Ontology ;
+    rdfs:comment "Experimental OWL 2 DL cardinality module for the M6 review; tests logical consistency, not closed-world data completeness. No source data are modified."@en .
+
+prolex:LexicalEntry a owl:Class .
+prolex:Prolexeme a owl:Class ; rdfs:subClassOf prolex:LexicalEntry .
+prolex:Derivative a owl:Class ; rdfs:subClassOf prolex:LexicalEntry .
+prolex:Instance a owl:Class ; rdfs:subClassOf prolex:LexicalEntry .
+prolex:Alias a owl:Class ; rdfs:subClassOf prolex:LexicalEntry .
+prolex:Language a owl:Class .
+prolex:Pivot a owl:Class .
+
+prolex:hasLanguage a owl:ObjectProperty ; rdfs:range prolex:Language .
+ontolex:denotes a owl:ObjectProperty ; rdfs:range prolex:Pivot .
+prolex:isLexicalEntryOf a owl:ObjectProperty ; rdfs:range prolex:Pivot .
+
+# Every lexical entry has exactly one language, as a qualified OWL cardinality.
+prolex:LexicalEntry rdfs:subClassOf [
+    a owl:Restriction ;
+    owl:onProperty prolex:hasLanguage ;
+    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+    owl:onClass prolex:Language
+] .
+
+# Prolexemes link to pivots using ontolex:denotes (not isLexicalEntryOf).
+# With the open-world semantics, absent explicit links do NOT imply inconsistency.
+prolex:Prolexeme rdfs:subClassOf [
+    a owl:Restriction ;
+    owl:onProperty ontolex:denotes ;
+    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+    owl:onClass prolex:Pivot
+] .
+
+# The three specialized categories use isLexicalEntryOf for their pivot.
+prolex:Derivative rdfs:subClassOf [
+    a owl:Restriction ;
+    owl:onProperty prolex:isLexicalEntryOf ;
+    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+    owl:onClass prolex:Pivot
+] .
+prolex:Instance rdfs:subClassOf [
+    a owl:Restriction ;
+    owl:onProperty prolex:isLexicalEntryOf ;
+    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+    owl:onClass prolex:Pivot
+] .
+prolex:Alias rdfs:subClassOf [
+    a owl:Restriction ;
+    owl:onProperty prolex:isLexicalEntryOf ;
+    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+    owl:onClass prolex:Pivot
+] .

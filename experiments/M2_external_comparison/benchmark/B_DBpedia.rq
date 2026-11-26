@@ -1,0 +1,1 @@
+PREFIX dbr: <http://dbpedia.org/resource/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT DISTINCT ?region ?label WHERE { ?region dbo:country dbr:France ; a dbo:Region ; rdfs:label ?label . FILTER(LANG(?label) = "fr") } ORDER BY ?label

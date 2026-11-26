@@ -1,0 +1,77 @@
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix prolex: <https://prolexbase.univ-oran.dz/ontology#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+prolex:Form_prolexeme_arb_20610 a ontolex:Form ;
+    ontolex:writtenRep "القاهرة"@ar ;
+    prolex:formType "prolexeme" .
+
+prolex:Form_prolexeme_eng_7702 a ontolex:Form ;
+    ontolex:writtenRep "Cairo"@en ;
+    prolex:formType "prolexeme" .
+
+prolex:Form_prolexeme_fra_46763 a ontolex:Form ;
+    ontolex:writtenRep "Le Caire"@fr ;
+    prolex:formType "prolexeme" .
+
+prolex:Language_arb a prolex:Language ;
+    prolex:hasScript prolex:Script_4 ;
+    prolex:languageISO "arb" ;
+    prolex:languageName "Arabic"@en .
+
+prolex:Language_eng a prolex:Language ;
+    prolex:hasScript prolex:Script_1 ;
+    prolex:languageISO "eng" ;
+    prolex:languageName "English"@en .
+
+prolex:Language_fra a prolex:Language ;
+    prolex:hasScript prolex:Script_1 ;
+    prolex:languageISO "fra" ;
+    prolex:languageName "French"@en .
+
+prolex:Script_4 a prolex:Script ;
+    prolex:scriptName "Arabic"@en,
+        "arabe"@fr .
+
+prolex:Type_23 a prolex:Type ;
+    prolex:typeLabel "city"@en,
+        "Ville"@fr .
+
+prolex:LexicalEntry_prolexeme_arb_20610 a prolex:LexicalEntry,
+        prolex:Prolexeme ;
+    ontolex:canonicalForm prolex:Form_prolexeme_arb_20610 ;
+    ontolex:denotes prolex:Pivot_46763 ;
+    prolex:hasLanguage prolex:Language_arb ;
+    prolex:isLexicalEntryOf prolex:Pivot_46763 ;
+    prolex:lexicalType "prolexeme" .
+
+prolex:LexicalEntry_prolexeme_eng_7702 a prolex:LexicalEntry,
+        prolex:Prolexeme ;
+    ontolex:canonicalForm prolex:Form_prolexeme_eng_7702 ;
+    ontolex:denotes prolex:Pivot_46763 ;
+    prolex:hasLanguage prolex:Language_eng ;
+    prolex:isLexicalEntryOf prolex:Pivot_46763 ;
+    prolex:lexicalType "prolexeme" .
+
+prolex:LexicalEntry_prolexeme_fra_46763 a prolex:LexicalEntry,
+        prolex:Prolexeme ;
+    ontolex:canonicalForm prolex:Form_prolexeme_fra_46763 ;
+    ontolex:denotes prolex:Pivot_46763 ;
+    prolex:hasLanguage prolex:Language_fra ;
+    prolex:isLexicalEntryOf prolex:Pivot_46763 ;
+    prolex:lexicalType "prolexeme" .
+
+prolex:Script_1 a prolex:Script ;
+    prolex:scriptName "Latin"@en,
+        "latin"@fr .
+
+prolex:Pivot_46763 a prolex:Pivot ;
+    rdfs:label "Pivot_46763" ;
+    ontolex:isDenotedBy prolex:LexicalEntry_prolexeme_arb_20610,
+        prolex:LexicalEntry_prolexeme_eng_7702,
+        prolex:LexicalEntry_prolexeme_fra_46763 ;
+    prolex:hasLexicalEntry prolex:LexicalEntry_prolexeme_arb_20610,
+        prolex:LexicalEntry_prolexeme_eng_7702,
+        prolex:LexicalEntry_prolexeme_fra_46763 ;
+    prolex:hasType prolex:Type_23 .
+

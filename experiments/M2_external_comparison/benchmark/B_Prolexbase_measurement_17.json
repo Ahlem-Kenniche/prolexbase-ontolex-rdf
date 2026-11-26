@@ -1,0 +1,3576 @@
+{
+  "head" : {
+    "vars" : [
+      "region",
+      "label"
+    ]
+  },
+  "results" : {
+    "bindings" : [
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_55582"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Afrique-Occidentale française"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47955"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Agenais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47956"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Albigeois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_55641"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Algérie française"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_14"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Alsace"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48357"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Alsace-Lorraine"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47957"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Angoumois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47958"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Anjou"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47959"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Antilles françaises"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_19"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Aquitaine"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47960"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Argonne"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47961"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Armagnac"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48473"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Armor"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48474"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Armorique"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47962"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Artois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47963"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Arvernie"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47964"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Aubrac"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47965"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Aunis"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47966"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Austrasie"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47967"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Autunois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_23"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Auvergne"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47968"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Auxerrois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47969"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Auxois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47970"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Avallon"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47971"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Avesnois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47972"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Avranchin"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47973"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Balagne"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47974"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Baronnie de Sérignan"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48091"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Baronnies"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47975"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Barrois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47976"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Bas-Maine"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47977"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Bas-Poitou"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47978"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Basse-Marche"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_10"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Basse-Normandie"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47979"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Basses-Alpes"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47980"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Baugeois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47981"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Bazadais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47983"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Beauce"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47984"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Beaujolais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48694"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Beauvaisis"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47985"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Belle Île en Mer"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47986"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Belledonne"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47987"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Bergeracois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47988"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Berry"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47989"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Bessin"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47992"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Bigorre"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47993"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Bitcherland"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47994"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Bitterois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47991"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Bière"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47995"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Bocage Vendéen"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47996"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Bordelais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47997"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Bouchardais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47998"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Boulonnais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47999"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Bourbonnais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_11"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Bourgogne"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48000"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Brenne"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48001"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Bresse"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_17"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Bretagne"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48002"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Briançonnais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48003"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Brie"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48004"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Brionnais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48005"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Bugey"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48006"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Burgondie"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47982"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Béarn"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_47990"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Béthunois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48007"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Calaisis"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48008"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Camargue"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48009"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Cambrésis"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48010"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Capcir"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48011"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Carembault"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48012"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Carlitte"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48013"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Cerdagne"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48015"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Chablais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48016"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Champagne"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48017"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Champagne Berrichonne"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_6"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Champagne-Ardenne"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48018"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Charente Limousine"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48019"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Charentes"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48020"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Charolais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48021"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Chinonais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48022"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Choletais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_49366"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Clipperton"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48023"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Clunysois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48024"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Combe de Savoie"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48025"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Combournais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48026"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Comminges"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48027"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Comtat Venaissin"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48028"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Comté de Bar"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48029"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Comté de Bourgogne"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48030"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Comté de Dabo"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48031"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Comté de Forcalquier"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48032"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Comté de Hanau-Lichtenberg"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48033"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Comté de Montbéliard"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48034"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Comté de Nice"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48035"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Comté de Provence"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48036"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Condomois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48037"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Conflent"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48038"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Corbières"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48039"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Cornouaille"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_26"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Corse"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48042"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Cotentin"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48043"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Couserans"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48044"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Coutançais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48045"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Craonnais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48014"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Cévennes"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48040"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Côte d'Azur"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48041"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Côte des Bars"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_55661"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Côte française des Somalis"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48046"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Dauphiné"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48047"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Diois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48048"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Dombes"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48049"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Domfrontais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48050"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Dronne-Double"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48051"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Duché de Guise"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48052"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Duché de Savoie"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48053"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Enclave des Papes"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48054"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Entre-Deux-Mers"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48055"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Faucigny"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48056"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Ferrain"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48057"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Flandre Wallone"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48058"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Forez"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_15"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Franche-Comté"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48059"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Gabardan"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48060"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Gascogne"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48065"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Gothie"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48064"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Goëlo"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48066"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Grande Chartreuse"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48067"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Grande Limagne"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48068"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Grandes Landes"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48069"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Grésivaudan"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_1"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Guadeloupe"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48070"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Gurson"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_3"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Guyane"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48071"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Guyenne"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48061"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Gâtinais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48062"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Gâtine"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48063"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Gévaudan"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48072"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Haut-Bugey"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48073"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Haut-Comminges"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48076"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Haut-Maine"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_8"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Haute-Normandie"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48074"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Haute-Provence"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48075"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Hautes-Corbières"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48077"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Heimburg"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48078"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Hurepoix"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48079"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Icauna"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48082"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Ile d'Oléron"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48080"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Ile de Noirmoutier"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48081"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Ile de Ré"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48083"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Iles au Vent"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_51736"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Indochine française"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_51897"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Juan de Nova"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48084"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Jura Alsacien"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48085"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "La Petite Crau"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48086"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Labourd"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48087"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Languedoc"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_24"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Languedoc-Roussillon"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48088"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Lauragais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48093"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Liancourtois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48094"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Libournais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_21"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Limousin"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48095"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Livradois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_13"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Lorraine"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48096"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Lotharingie"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48097"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Lyonnais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48098"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Mandubie"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48099"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Marche"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48100"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Marensin"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48101"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Margeride"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48102"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Marquenterre"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48103"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Marsan"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_2"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Martinique"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48104"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Mauges"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48105"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Maurienne"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_20"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Midi-Pyrénées"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48108"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Minervois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48109"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Monts d'Aubrac"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48110"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Monts du Forez"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48111"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Monts du Lyonnais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48112"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Morinie"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48113"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Morvan"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48114"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Multien"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48106"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Médoc"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48107"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Mélantois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48115"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Narbonnais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_46925"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Navarre"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48116"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Neustrie"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48117"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Nivernais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_12"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Nord-Pas-de-Calais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48118"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Normandie"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_52051"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Nouvelle-Calédonie"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48119"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Novempopulanie"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48120"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Occitanie"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48121"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Oisans"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48122"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Omois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48123"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Orléanais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48124"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Ostrevent"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_55721"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Oubangui-Chari"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48125"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Passais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_46857"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays Basque"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48126"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays Bigouden"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48127"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays Blinois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48143"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays Fouesnantais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48144"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays Gallo"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48145"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays Messin"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48146"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays Pourleth"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48147"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays Vannetais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48128"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays d'Auge"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48142"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays d'Ouche"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48129"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays de Born"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48130"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays de Bray"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48131"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays de Caux"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48132"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays de Die"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48133"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays de Hanau"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48134"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays de Lyons"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48090"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays de Léon"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48135"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays de Montbéliard"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48136"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays de Retz"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48137"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays de Thelle"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48138"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays de Vilaine"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_16"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays de la Loire"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48139"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays des Coevrons"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48141"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays des Voconces"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48140"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pays des Véliocasses"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48148"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Penthièvre"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48149"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Perche"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48150"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Perche-Gouët"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48152"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Perthois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48153"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Petite-Beauce"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_7"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Picardie"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48155"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Plantaurel"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48156"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Poher"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48157"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pointe du Raz"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48158"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Poitou"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_18"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Poitou-Charentes"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_52334"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Polynésie française"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48159"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Porcien"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_52355"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Port-Cros"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48160"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pourleth"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48162"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Presqu'île Guérandaise"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48161"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Presqu'île de Rhuys"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48164"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Principauté d'Orange"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48163"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Principauté de Montbéliard"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_55749"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Protectorat français du Maroc"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48165"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Provence"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_55717"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Provinces illyriennes"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48166"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Puisaye"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48151"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Périgord"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48154"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Pévèle"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48167"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Quercy"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48169"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Rethélois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48170"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Rouergue"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48171"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Roumois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48172"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Roussillon"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_9"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Région Centre"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_25"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Région Provence-Alpes-Côte-d'Azur"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_22"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Région Rhône-Alpes"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48168"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "République de Gênes"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_2602"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Réunion"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_55459"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Saint-Barthélemy"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_52759"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Saint-Pierre-et-Miquelon"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48173"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Saintonge"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48174"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Salanque"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48175"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Sancerrois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48176"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Saosnois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48177"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Sarde"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48178"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Saumurois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48089"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Segala"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48179"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Seigneurie du Chatelot"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_52920"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Seine-et-Oise"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48180"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Septimanie"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48182"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Soissonnais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48183"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Sologne"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48184"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Solrézis"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_55670"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Soudan français"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48185"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Soule"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_46203"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Sud-Ouest"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48186"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Sud-Ouest"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48187"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Sundgau"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48181"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Séquani"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48188"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Tarentaise"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48189"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Termenès"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48190"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Ternois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48191"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Terre Plaine"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48192"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Thiérache"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48193"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Touraine"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48195"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Tricastin"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48196"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Trièves"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48194"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Trégor"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48197"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Val de Loire"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48198"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Val de Loue"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48199"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Val de Saire"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48200"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Valenciennois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48204"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Vallespir"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48201"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Vallée Borgne"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48202"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Vallée d'Auge"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48203"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Vallée de l'Ubaye"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48205"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Valois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48206"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Velay"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48207"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Velin"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48208"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Vendée Militaire"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48209"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Vendômois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48210"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Vercors"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48211"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Vermandois"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48212"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Vexin"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48213"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Vicomté de Turenne"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48214"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Viennoise"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48216"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Vivarais"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48215"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Vièvre"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_53915"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Wallis-et- Futuna"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48217"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Woerthoise"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48218"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Woëvre"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48219"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Zornthal"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_50020"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "comté de Foix"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48624"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "duché de Bar"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_48092"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "les Marches de Bretagne"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_53890"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "parc naturel régional des Volcans d'Auvergne"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_53898"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "parc naturel régional des Vosges du Nord"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_72381"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Île d'Yeu"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_5"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "Île-de-France"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_51342"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "îles Glorieuses"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_50169"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "îles Kerguelen"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_50547"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "îles Loyauté"
+        }
+      },
+      {
+        "region" : {
+          "type" : "uri",
+          "value" : "https://prolexbase.univ-oran.dz/ontology#Pivot_51701"
+        },
+        "label" : {
+          "xml:lang" : "fr",
+          "type" : "literal",
+          "value" : "îles d'Hyères"
+        }
+      }
+    ]
+  }
+}

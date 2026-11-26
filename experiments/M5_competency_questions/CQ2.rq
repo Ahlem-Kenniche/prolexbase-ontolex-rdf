@@ -1,0 +1,9 @@
+# CQ2 — Conceptual; Is Brittany explicitly recorded as a meronym of France?
+# Observed 1 row(s); 0.1 s GraphDB Workbench
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+SELECT DISTINCT ?partie ?type ?nomType WHERE {
+  prolex:Pivot_27 prolex:hasMeronym ?partie .
+  ?partie prolex:hasType ?type .
+  OPTIONAL { ?type prolex:typeLabel ?nomType . FILTER(LANG(?nomType) = "fr") }
+  FILTER(?partie = prolex:Pivot_17)
+}

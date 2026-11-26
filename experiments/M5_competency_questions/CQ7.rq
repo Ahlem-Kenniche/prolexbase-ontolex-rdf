@@ -1,0 +1,9 @@
+# CQ7 — Morphological; Which Arabic instances expose explicit morphological annotations?
+# Observed 20 (LIMIT 20) row(s); 1.8 s GraphDB Workbench
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT DISTINCT ?instance ?formeEcrite ?morphologie WHERE {
+  ?instance a prolex:Instance ; prolex:hasLanguage prolex:Language_arb ;
+            prolex:hasMorphology ?morphologie ; ontolex:otherForm ?forme .
+  ?forme ontolex:writtenRep ?formeEcrite .
+} ORDER BY ?instance LIMIT 20

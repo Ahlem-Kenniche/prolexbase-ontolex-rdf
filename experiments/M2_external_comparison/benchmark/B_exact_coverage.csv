@@ -1,0 +1,55 @@
+﻿resource,reference,found,entity_uris
+Prolexbase,Auvergne-Rhône-Alpes,False,
+Prolexbase,Bourgogne-Franche-Comté,False,
+Prolexbase,Bretagne,True,https://prolexbase.univ-oran.dz/ontology#Pivot_17
+Prolexbase,Centre-Val de Loire,False,
+Prolexbase,Corse,True,https://prolexbase.univ-oran.dz/ontology#Pivot_26
+Prolexbase,Grand Est,False,
+Prolexbase,Hauts-de-France,False,
+Prolexbase,Île-de-France,True,https://prolexbase.univ-oran.dz/ontology#Pivot_5
+Prolexbase,Normandie,True,https://prolexbase.univ-oran.dz/ontology#Pivot_48118
+Prolexbase,Nouvelle-Aquitaine,False,
+Prolexbase,Occitanie,True,https://prolexbase.univ-oran.dz/ontology#Pivot_48120
+Prolexbase,Pays de la Loire,True,https://prolexbase.univ-oran.dz/ontology#Pivot_16
+Prolexbase,Provence-Alpes-Côte d'Azur,False,
+Prolexbase,Guadeloupe,True,https://prolexbase.univ-oran.dz/ontology#Pivot_1
+Prolexbase,Martinique,True,https://prolexbase.univ-oran.dz/ontology#Pivot_2
+Prolexbase,Guyane,True,https://prolexbase.univ-oran.dz/ontology#Pivot_3
+Prolexbase,La Réunion,False,
+Prolexbase,Mayotte,False,
+Wikidata,Auvergne-Rhône-Alpes,True,http://www.wikidata.org/entity/Q18338206
+Wikidata,Bourgogne-Franche-Comté,True,http://www.wikidata.org/entity/Q18578267
+Wikidata,Bretagne,True,http://www.wikidata.org/entity/Q12130
+Wikidata,Centre-Val de Loire,True,http://www.wikidata.org/entity/Q13947
+Wikidata,Corse,True,http://www.wikidata.org/entity/Q14112
+Wikidata,Grand Est,True,http://www.wikidata.org/entity/Q18677983
+Wikidata,Hauts-de-France,True,http://www.wikidata.org/entity/Q18677767
+Wikidata,Île-de-France,True,http://www.wikidata.org/entity/Q13917
+Wikidata,Normandie,True,http://www.wikidata.org/entity/Q18677875
+Wikidata,Nouvelle-Aquitaine,True,http://www.wikidata.org/entity/Q18678082
+Wikidata,Occitanie,True,http://www.wikidata.org/entity/Q18678265
+Wikidata,Pays de la Loire,True,http://www.wikidata.org/entity/Q16994
+Wikidata,Provence-Alpes-Côte d'Azur,True,http://www.wikidata.org/entity/Q15104
+Wikidata,Guadeloupe,True,http://www.wikidata.org/entity/Q17012
+Wikidata,Martinique,True,http://www.wikidata.org/entity/Q17054
+Wikidata,Guyane,True,http://www.wikidata.org/entity/Q3769
+Wikidata,La Réunion,True,http://www.wikidata.org/entity/Q17070
+Wikidata,Mayotte,True,http://www.wikidata.org/entity/Q17063
+DBpedia,Auvergne-Rhône-Alpes,True,http://dbpedia.org/resource/Auvergne-Rhône-Alpes
+DBpedia,Bourgogne-Franche-Comté,False,
+DBpedia,Bretagne,True,http://dbpedia.org/resource/Brittany
+DBpedia,Centre-Val de Loire,False,
+DBpedia,Corse,True,http://dbpedia.org/resource/Corsica
+DBpedia,Grand Est,True,http://dbpedia.org/resource/Grand_Est
+DBpedia,Hauts-de-France,False,
+DBpedia,Île-de-France,True,http://dbpedia.org/resource/Île-de-France
+DBpedia,Normandie,True,http://dbpedia.org/resource/Normandy
+DBpedia,Nouvelle-Aquitaine,False,
+DBpedia,Occitanie,False,
+DBpedia,Pays de la Loire,True,http://dbpedia.org/resource/Pays_de_la_Loire
+DBpedia,Provence-Alpes-Côte d'Azur,True,http://dbpedia.org/resource/Provence-Alpes-Côte_d'Azur
+DBpedia,Guadeloupe,True,http://dbpedia.org/resource/Guadeloupe
+DBpedia,Martinique,True,http://dbpedia.org/resource/Martinique
+DBpedia,Guyane,False,
+DBpedia,La Réunion,True,http://dbpedia.org/resource/Réunion
+DBpedia,Mayotte,True,http://dbpedia.org/resource/Mayotte

@@ -1,122 +1,22 @@
-# Reproduction Guide
+# Reproduction guide
 
-## 1. Required tools
+## Requirements
 
-Install the following tools:
-
-- Python 3.12 or later
-- MySQL
-- GraphDB or Apache Jena Fuseki
-- Protégé
-
-## 2. Install Python dependencies
-
-From the repository root, run:
+Install Python and the dependencies listed in `requirements.txt`. MySQL is needed for the relational example and source audits; GraphDB is needed for repository-level SPARQL and HTTP workloads. Protégé and HermiT are used for the documented OWL modules.
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
+sha256sum -c SHA256SUMS.txt
 ```
 
-## 3. Configure the database connection
+## Paired SQL and RDF samples
 
-Create a local configuration file from the public example:
+Read `supplementary/data_samples/README.md` for the scope, source identifiers and expected results. In an empty MySQL 8 schema, load `schema_sample.sql`, then `cairo_source_sample.sql`; inspect with `validation_queries.sql`. The original DDL has not been executed as part of the sample extraction verification. Load `cairo_combined_sample.ttl` into an empty RDF repository and execute the four queries in `supplementary/data_samples/queries/` independently, with inference disabled. Expected results are three canonical lexicalizations, five nisba forms, four provenance records and five temporal observations. The samples do not contain the complete graph. The extracted vocabulary is `supplementary/data_samples/prolexbase_ontology.ttl`.
 
-```bash
-cp config.example.yaml config.yaml
-```
+## Transformation and repository-level experiments
 
-Then edit `config.yaml` with your own MySQL connection parameters:
+See `generation/README.md` and `generation/source_tools/config.example.yaml`. Use authorized local data and configure the connection and input/output paths. Do not commit credentials. The source tools are provided for inspection and reuse; exact end-to-end regeneration of the evaluated graph has not been independently verified.
 
-```yaml
-database:
-  host: "localhost"
-  user: "your_username"
-  password: "your_password"
-  name: "your_local_prolexbase_database"
+Consult `MANUSCRIPT_CROSSWALK.md` and the README in each experiment directory for the executed queries, measurement protocol, raw data and validation scope. The ten competency questions are in `experiments/M5_competency_questions/`; execute each separately. The OWL restrictions and SHACL profiles have different documented scopes, and the limited example is not a substitute for the full evaluated graph.
 
-output:
-  rdf_file: "rdf/prolexbase-full.ttl"
-```
-
-The full Prolexbase database is not included in this repository. The configuration file is provided only to show how the transformation script can be connected to a local Prolexbase-compatible MySQL database.
-
-`config.yaml` is ignored by Git because it may contain private credentials.
-
-## 4. Generate RDF/Turtle data
-
-Run:
-
-```bash
-python scripts/generate_rdf.py --config config.yaml
-```
-
-You can also specify a custom output file:
-
-```bash
-python scripts/generate_rdf.py --config config.yaml --output rdf/prolexbase-full.ttl
-```
-
-## 5. Visualize the ontology in Protégé
-
-Open:
-
-```text
-ontology/prolexbase-ontolex.ttl
-```
-
-The ontology file is provided in Turtle format.
-
-## 6. Load data into GraphDB
-
-Create a new GraphDB repository, then import one of the following files:
-
-```text
-rdf/sample.ttl
-rdf/prolexbase-full.ttl
-```
-
-The full file is not included in this Git-ready package and should be obtained from the project authors or from the external dataset archive.
-
-## 7. Run SPARQL validation queries
-
-The validation queries are located in:
-
-```text
-sparql/
-```
-
-They include competency questions `CQ1` to `CQ10` and additional result queries `R1` to `R9`.
-
-## 8. Expected results
-
-Expected outputs are documented in:
-
-```text
-results/competency_question_outputs.md
-results/quantitative_results.csv
-results/screenshots/
-```
-
-## 9. Source and generated resource statistics
-
-The full Prolexbase source snapshot used in the associated article contains:
-
-- 73,863 conceptual pivots
-- 231,408 prolexemes
-- 42,401 derivatives
-- approximately 483,475 inflected instances
-- 271,853 frequency entries
-
-The complete generated RDF graph contains:
-
-- 6,988,636 RDF triples
-- 73,863 pivots
-- 417,013 generated lexical-entry resources, including prolexemes and materialized form-level entries
-- 178,790 Arabic forms
-- 229,944 canonical forms
-- 187,069 other forms
-- 42,401 derivative forms
-- 16,645 aliases
-- 3,805,724 multilingual links
-
-The value 417,013 should not be interpreted as the number of relational Prolexbase prolexemes. It reflects the RDF materialization strategy, which creates resources from prolexeme rows as well as from derivative and instance-level tables.
+The complete SQL and RDF resources are not included. Access and reuse are subject to the original resource licence and institutional authorization.

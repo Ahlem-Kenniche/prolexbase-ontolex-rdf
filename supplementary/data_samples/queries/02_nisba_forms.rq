@@ -1,0 +1,7 @@
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT DISTINCT ?relation ?form ?writtenForm WHERE {
+  VALUES ?relation { ontolex:canonicalForm ontolex:otherForm }
+  prolex:LexicalEntry_derivative_arb_1480 ?relation ?form .
+  ?form ontolex:writtenRep ?writtenForm .
+} ORDER BY ?relation ?form

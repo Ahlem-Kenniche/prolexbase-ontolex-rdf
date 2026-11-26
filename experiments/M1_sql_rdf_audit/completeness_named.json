@@ -1,0 +1,93 @@
+[
+  {
+    "language": "arb",
+    "source_prolexemes": 15749,
+    "null_labels": 0,
+    "non_null_labels": 15749,
+    "null_pivots": 0
+  },
+  {
+    "language": "arz",
+    "source_prolexemes": 1632,
+    "null_labels": 0,
+    "non_null_labels": 1632,
+    "null_pivots": 0
+  },
+  {
+    "language": "deu",
+    "source_prolexemes": 13844,
+    "null_labels": 13037,
+    "non_null_labels": 807,
+    "null_pivots": 0
+  },
+  {
+    "language": "eng",
+    "source_prolexemes": 20262,
+    "null_labels": 468,
+    "non_null_labels": 19794,
+    "null_pivots": 0
+  },
+  {
+    "language": "fra",
+    "source_prolexemes": 71592,
+    "null_labels": 255,
+    "non_null_labels": 71337,
+    "null_pivots": 0
+  },
+  {
+    "language": "ita",
+    "source_prolexemes": 12103,
+    "null_labels": 11349,
+    "non_null_labels": 754,
+    "null_pivots": 0
+  },
+  {
+    "language": "kor",
+    "source_prolexemes": 8753,
+    "null_labels": 8525,
+    "non_null_labels": 228,
+    "null_pivots": 0
+  },
+  {
+    "language": "nld",
+    "source_prolexemes": 26868,
+    "null_labels": 26179,
+    "non_null_labels": 689,
+    "null_pivots": 13434
+  },
+  {
+    "language": "pol",
+    "source_prolexemes": 27647,
+    "null_labels": 384,
+    "non_null_labels": 27263,
+    "null_pivots": 0
+  },
+  {
+    "language": "por",
+    "source_prolexemes": 11585,
+    "null_labels": 11060,
+    "non_null_labels": 525,
+    "null_pivots": 0
+  },
+  {
+    "language": "spa",
+    "source_prolexemes": 10792,
+    "null_labels": 10048,
+    "non_null_labels": 744,
+    "null_pivots": 0
+  },
+  {
+    "language": "srp",
+    "source_prolexemes": 8526,
+    "null_labels": 7944,
+    "non_null_labels": 582,
+    "null_pivots": 0
+  },
+  {
+    "language": "wol",
+    "source_prolexemes": 591,
+    "null_labels": 591,
+    "non_null_labels": 0,
+    "null_pivots": 0
+  }
+]

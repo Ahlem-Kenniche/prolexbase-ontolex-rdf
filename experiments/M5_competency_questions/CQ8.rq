@@ -1,0 +1,9 @@
+# CQ8 — Morphological; Which source prolexemes underlie Arabic instances?
+# Observed 20 (LIMIT 20) row(s); 1.6 s GraphDB Workbench
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT DISTINCT ?instance ?formeEcrite ?prolexemeSource WHERE {
+  ?instance a prolex:Instance ; prolex:hasLanguage prolex:Language_arb ;
+            prolex:sourceProlexeme ?prolexemeSource ; ontolex:otherForm ?forme .
+  ?forme ontolex:writtenRep ?formeEcrite .
+} ORDER BY ?instance LIMIT 20

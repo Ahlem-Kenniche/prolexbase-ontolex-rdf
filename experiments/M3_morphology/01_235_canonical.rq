@@ -1,0 +1,7 @@
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT (COUNT(DISTINCT ?entry) AS ?entries) WHERE {
+ ?entry a prolex:Derivative ; ontolex:canonicalForm ?form .
+ ?entry prolex:hasLanguage prolex:Language_arb .
+}

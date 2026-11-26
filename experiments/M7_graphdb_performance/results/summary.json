@@ -1,0 +1,70 @@
+{
+  "metadata": {
+    "endpoint": "http://localhost:7200/repositories/Prolexbase_IJITCS_TEST",
+    "include_inferred_requested": false,
+    "warmups": 3,
+    "runs": 20,
+    "timeout_seconds": 300,
+    "start_utc": "2026-11-18T15:53:10.384890+00:00",
+    "percentile_method": "linear interpolation rank (n-1)*p; warmups excluded",
+    "timing_scope": "wall-clock HTTP round trip; NOT GraphDB engine-only time",
+    "python_standard_library": true
+  },
+  "workloads": [
+    {
+      "id": "B1",
+      "query": "Arabic–French common pivots",
+      "n_measured": 20,
+      "min_ms": 599.556,
+      "mean_ms": 670.8989,
+      "p50_ms": 680.135,
+      "p95_ms": 722.94415,
+      "max_ms": 724.011,
+      "rows_returned": 1
+    },
+    {
+      "id": "B2",
+      "query": "Arabic derivatives grouped by category",
+      "n_measured": 20,
+      "min_ms": 82.267,
+      "mean_ms": 99.97105,
+      "p50_ms": 98.99799999999999,
+      "p95_ms": 114.5852,
+      "max_ms": 119.13,
+      "rows_returned": 4
+    },
+    {
+      "id": "B3",
+      "query": "Explicit semantic relations grouped by predicate",
+      "n_measured": 20,
+      "min_ms": 59.929,
+      "mean_ms": 75.1831,
+      "p50_ms": 71.386,
+      "p95_ms": 96.47135000000003,
+      "max_ms": 119.259,
+      "rows_returned": 3
+    },
+    {
+      "id": "B4",
+      "query": "Canonical labels for Cairo pivot",
+      "n_measured": 20,
+      "min_ms": 13.753,
+      "mean_ms": 21.9369,
+      "p50_ms": 18.6635,
+      "p95_ms": 33.26955000000002,
+      "max_ms": 47.454,
+      "rows_returned": 8
+    },
+    {
+      "id": "B5",
+      "query": "Three-language pivot lookup",
+      "n_measured": 20,
+      "min_ms": 1110.016,
+      "mean_ms": 1337.5291,
+      "p50_ms": 1337.1015,
+      "p95_ms": 1443.4169,
+      "max_ms": 1473.036,
+      "rows_returned": 20
+    }
+  ]
+}

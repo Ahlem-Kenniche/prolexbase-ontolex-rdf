@@ -1,0 +1,2 @@
+# Supporting morphology checks
+These original aggregate reports describe scoped checks and migration preparation; they are not full-graph SHACL or HermiT reports. The candidate identification report precedes application of the mapping. Four orthographic flags are not a measurement of linguistic accuracy. The migration application report documents matched removals and additions; the postcheck in the parent directory documents their presence in the checked export.

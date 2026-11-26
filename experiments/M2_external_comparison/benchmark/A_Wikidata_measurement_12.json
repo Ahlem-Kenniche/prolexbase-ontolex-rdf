@@ -1,0 +1,88 @@
+{
+  "head" : {
+    "vars" : [ "language", "label" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "language" : {
+        "type" : "literal",
+        "value" : "ar"
+      },
+      "label" : {
+        "xml:lang" : "ar",
+        "type" : "literal",
+        "value" : "القاهرة"
+      }
+    }, {
+      "language" : {
+        "type" : "literal",
+        "value" : "arz"
+      },
+      "label" : {
+        "xml:lang" : "arz",
+        "type" : "literal",
+        "value" : "القاهره"
+      }
+    }, {
+      "language" : {
+        "type" : "literal",
+        "value" : "de"
+      },
+      "label" : {
+        "xml:lang" : "de",
+        "type" : "literal",
+        "value" : "Kairo"
+      }
+    }, {
+      "language" : {
+        "type" : "literal",
+        "value" : "en"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cairo"
+      }
+    }, {
+      "language" : {
+        "type" : "literal",
+        "value" : "fr"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Le Caire"
+      }
+    }, {
+      "language" : {
+        "type" : "literal",
+        "value" : "ko"
+      },
+      "label" : {
+        "xml:lang" : "ko",
+        "type" : "literal",
+        "value" : "카이로"
+      }
+    }, {
+      "language" : {
+        "type" : "literal",
+        "value" : "pl"
+      },
+      "label" : {
+        "xml:lang" : "pl",
+        "type" : "literal",
+        "value" : "Kair"
+      }
+    }, {
+      "language" : {
+        "type" : "literal",
+        "value" : "sr"
+      },
+      "label" : {
+        "xml:lang" : "sr",
+        "type" : "literal",
+        "value" : "Каиро"
+      }
+    } ]
+  }
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "predicate": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#accessibleVia"
+    },
+    "n": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "3906"
+    }
+  },
+  {
+    "predicate": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#hasMeronym"
+    },
+    "n": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "67391"
+    }
+  },
+  {
+    "predicate": {
+      "type": "uri",
+      "value": "https://prolexbase.univ-oran.dz/ontology#hasSynonym"
+    },
+    "n": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "1276"
+    }
+  }
+]

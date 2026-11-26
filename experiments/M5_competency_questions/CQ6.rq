@@ -1,0 +1,11 @@
+# CQ6 — Morphological; Which Arabic Cairo derivatives and categories are stored?
+# Observed 5 row(s); 0.3 s GraphDB Workbench (2026-11-24)
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT DISTINCT ?entry ?written ?category WHERE {
+ ?entry a prolex:Derivative ; prolex:isLexicalEntryOf prolex:Pivot_46763 ; prolex:hasLanguage prolex:Language_arb .
+ { ?entry ontolex:canonicalForm ?form ; prolex:hasDerivativeCategory ?category . }
+ UNION { ?entry ontolex:otherForm ?form . ?record a prolex:SourceDerivativeRecord ; prolex:sourceForm ?form ; prolex:sourceLexicalEntry ?entry ; prolex:sourceDerivativeCategoryId ?categoryId .
+ BIND(IRI(CONCAT(STR(prolex:), "DerivativeCategory_", STR(?categoryId))) AS ?category) }
+ ?form ontolex:writtenRep ?written .
+} ORDER BY ?category ?written

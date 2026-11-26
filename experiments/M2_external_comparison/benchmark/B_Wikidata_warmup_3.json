@@ -1,0 +1,268 @@
+{
+  "head" : {
+    "vars" : [ "region", "label" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18338206"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Auvergne-Rhône-Alpes"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18578267"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Bourgogne-Franche-Comté"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12130"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Bretagne"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13947"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Centre-Val de Loire"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q14112"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Corse"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18677983"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Grand Est"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17012"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Guadeloupe"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3769"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Guyane"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18677767"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Hauts-de-France"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q161258"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "La Passion–Clipperton"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17070"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "La Réunion"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17054"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Martinique"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17063"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Mayotte"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18677875"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Normandie"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18678082"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Nouvelle-Aquitaine"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q33788"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Nouvelle-Calédonie"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18678265"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Occitanie"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16994"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Pays de la Loire"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30971"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Polynésie française"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15104"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Provence-Alpes-Côte d'Azur"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25362"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Saint-Barthélemy"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q126125"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Saint-Martin"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34617"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Saint-Pierre-et-Miquelon"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q129003"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Terres australes et antarctiques françaises"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35555"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Wallis-et-Futuna"
+      }
+    }, {
+      "region" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13917"
+      },
+      "label" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Île-de-France"
+      }
+    } ]
+  }
+}

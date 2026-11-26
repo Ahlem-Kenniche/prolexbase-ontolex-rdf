@@ -1,14 +1,14 @@
 cff-version: 1.2.0
-title: "Prolexbase OWL/RDF Transformation"
-message: "If you use this repository, please cite the associated article."
+title: 'Conceptual Re-Engineering of a Multilingual Proper-Name Database into OntoLex-Lemon-Aligned
+  Linked Open Data: The Prolexbase Case'
+message: If you use these supplementary materials, please cite the associated manuscript
+  and this repository.
 authors:
-  - family-names: "Kenniche"
-    given-names: "Ahlem"
-  - family-names: "Lougmiri"
-    given-names: "Zekri"
-  - family-names: "Maurel"
-    given-names: "Denis"
-version: "1.0-review"
-date-released: "2026-06-28"
-license: "MIT"
-repository-code: "https://github.com/your-institution/prolexbase-owl-transformation"
+- family-names: Kenniche
+  given-names: Ahlem
+- family-names: Lougmiri
+  given-names: Zekri
+- family-names: Maurel
+  given-names: Denis
+repository-code: https://github.com/Ahlem-Kenniche/prolexbase-ontolex-rdf
+type: software

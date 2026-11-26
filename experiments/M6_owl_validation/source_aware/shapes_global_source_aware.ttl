@@ -1,0 +1,38 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix prolex: <https://prolexbase.univ-oran.dz/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Profil GLOBAL MINIMAL: contraintes certaines sur les ressources materialisees.
+# Les formes et les categories sont preservees; aucun lien de pivot obligatoire
+# n'est impose en raison des NULL source connus dans certaines langues.
+
+prolex:GlobalLexicalEntryShape a sh:NodeShape ;
+  sh:targetClass prolex:LexicalEntry ;
+  sh:property [ sh:path prolex:hasLanguage ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:or (
+    [ sh:property [ sh:path ontolex:canonicalForm ; sh:minCount 1 ] ]
+    [ sh:property [ sh:path ontolex:otherForm ; sh:minCount 1 ] ]
+  ) .
+
+prolex:GlobalWrittenFormShape a sh:NodeShape ;
+  sh:targetClass ontolex:Form ;
+  sh:property [ sh:path ontolex:writtenRep ; sh:minCount 1 ; sh:severity sh:Warning ; sh:message "Missing written representation: source quality issue to audit; not a passed lexical completeness constraint." ] .
+
+prolex:GlobalSourceDerivativeRecordShape a sh:NodeShape ;
+  sh:targetClass prolex:SourceDerivativeRecord ;
+  sh:property [ sh:path prolex:sourceDerivativeCategoryId ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path prolex:sourceForm ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path prolex:sourceLexicalEntry ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path prolex:sourcePivot ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:not [ sh:class prolex:LexicalEntry ] .
+
+prolex:GlobalTemporalFrequencyShape a sh:NodeShape ;
+  sh:targetClass prolex:TemporalFrequency ;
+  sh:property [ sh:path prolex:yearValue ; sh:minCount 1 ] ;
+  sh:property [ sh:path prolex:hasFrequencyCategory ; sh:minCount 1 ] ;
+  sh:property [ sh:path prolex:observedProlexeme ; sh:minCount 1 ] .
+
+# Profil additionnel pour les paradigmes arabes : utiliser shapes_235.ttl
+# du kit precedent en validation ciblee; ne pas melanger perimetres.

@@ -1,7 +1,5 @@
-# Prolexbase Data License
+# Prolexbase data and software licensing
 
-Prolexbase is a free multilingual proper-name resource distributed under the LGPL license.
+The original repository identified the Prolexbase-derived data as subject to the licence of the Prolexbase resource. The original MIT notice in `LICENSE` is retained for the originally licensed transformation script (`generation/source_tools/generate_rdf.py`, unchanged) and originally licensed associated documentation. This notice does not establish additional licensing rights for the other scripts, experimental evidence, SQL samples, RDF vocabulary or RDF data included here.
 
-The Prolexbase-derived sample data and RDF/Turtle files included in this repository follow the licensing terms of the original Prolexbase resource.
-
-The transformation scripts are distributed separately under the MIT License, as specified in `LICENSE`.
+The Prolexbase-derived materials remain subject to the original resource licence and institutional authorization. Confirm redistribution and reuse rights with the relevant rights holders. The full SQL database and the full RDF graph are not distributed in this repository.

@@ -1,0 +1,14 @@
+{
+  "database": "GraphDB 11.5.1",
+  "source": "GraphDB Workbench, Import > Server files",
+  "dataset_file": "statements (1).trig",
+  "size_displayed": "900.63 MB",
+  "new_repository": "Prolexbase_IJITCS_M7_LOAD",
+  "statements_added": 12874948,
+  "loading_seconds": 545,
+  "source_evidence": "evidence/load.png",
+  "scope": "Explicit export of operational repository; one observed import run",
+  "peak_memory_during_import": null,
+  "final_explicit_census": 12874966,
+  "difference_from_final_census": 18
+}

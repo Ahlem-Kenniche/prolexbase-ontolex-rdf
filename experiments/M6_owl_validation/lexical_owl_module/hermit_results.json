@@ -1,0 +1,18 @@
+{
+  "scope": "Reduced source-row-level OWL module covering 770740 records with experimental cardinality schema",
+  "jar": "HermiT standalone; Windows Java CLI",
+  "consistency": {
+    "parse_ms": 31895,
+    "reasoner_create_ms": 12704,
+    "check_ms": 116043,
+    "result": "owl:Thing is satisfiable"
+  },
+  "unsatisfiable": {
+    "parse_ms": 32565,
+    "reasoner_create_ms": 19502,
+    "check_ms": 107692,
+    "result": "only owl:Nothing listed"
+  },
+  "heap_limit_gb": 6,
+  "note": "An inferred-triple count is unavailable. Missing links are assessed separately with SPARQL. Correspondence of lexical typing to the evaluated morphology and provenance mapping has not been independently verified."
+}

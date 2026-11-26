@@ -1,0 +1,29 @@
+{
+  "source_file": "IJITCS_M6_770740_lexical_entries.ttl",
+  "source_size_bytes": 144381837,
+  "lexical_entry_subjects": 770740,
+  "explicit_type_counts": {
+    "LexicalEntry": 770740,
+    "Prolexeme": 229944,
+    "Alias": 16645,
+    "Derivative": 42401,
+    "Instance": 481748
+  },
+  "explicit_language_links": 770740,
+  "explicit_isLexicalEntryOf_links": 757304,
+  "explicit_denotes_links": 216510,
+  "language_individuals_explicitly_typed": 13,
+  "pivot_individuals_explicitly_typed": 73712,
+  "subclass_implied_LexicalEntry_by_category": {
+    "LexicalEntry_from_Prolexeme": 229944,
+    "LexicalEntry_from_Alias": 16645,
+    "LexicalEntry_from_Derivative": 42401,
+    "LexicalEntry_from_Instance": 481748
+  },
+  "new_LexicalEntry_type_assertions_from_subclass_axioms": 0,
+  "new_type_assertions_counted_for_selected_rules": 0,
+  "other_new_entailments": "NOT COUNTED: OWL full closure, anonymous existential witnesses, owl:Thing and axiomatic triples",
+  "caveat": "Not a total number of triples inferred by HermiT; checks only named LexicalEntry class assertions from four subclass axioms.",
+  "parse_warnings": [],
+  "duplicate_category_individuals": {}
+}

@@ -1,0 +1,10 @@
+PREFIX prolex: <https://prolexbase.univ-oran.dz/ontology#>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+SELECT DISTINCT ?pivot ?arName ?frName ?enName WHERE {
+    ?ar a prolex:Prolexeme ; prolex:hasLanguage prolex:Language_arb ; ontolex:denotes ?pivot ; ontolex:canonicalForm ?arForm .
+    ?arForm ontolex:writtenRep ?arName .
+    ?fr a prolex:Prolexeme ; prolex:hasLanguage prolex:Language_fra ; ontolex:denotes ?pivot ; ontolex:canonicalForm ?frForm .
+    ?frForm ontolex:writtenRep ?frName .
+    ?en a prolex:Prolexeme ; prolex:hasLanguage prolex:Language_eng ; ontolex:denotes ?pivot ; ontolex:canonicalForm ?enForm .
+    ?enForm ontolex:writtenRep ?enName .
+ } ORDER BY ?pivot LIMIT 20
